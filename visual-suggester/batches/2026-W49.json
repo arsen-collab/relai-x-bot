@@ -1,0 +1,202 @@
+{
+ "batch_file": "visual-suggester/batches/2026-W49.md",
+ "board_snapshot": {
+  "concept_count": 47,
+  "newest": "2026-09-09"
+ },
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "concepts": [
+  {
+   "caption": "No stock split, no reissue, no inflation schedule change. One Bitcoin has stayed one Bitcoin since 2009. Still the only money with a fixed, verifiable supply.",
+   "compliance": "unapproved",
+   "flags": [
+    "past performance"
+   ],
+   "format": "big_number",
+   "headline": "1 BTC = 1 BTC",
+   "id": "V01",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"680\" font-family=\"sans-serif\" font-size=\"110\" text-anchor=\"middle\" fill=\"#3D3D3D\">1 BTC <tspan fill=\"#111111\">=</tspan> 1 BTC</text><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Instagram post: Relai users are buying (bear market conviction)",
+   "needs_check": [],
+   "novelty": "Message is about Bitcoin's non-dilution and identity, not about buying behavior or market direction. Carries zero price-movement framing, unlike the bear-market item.",
+   "purpose": "Reinforce Bitcoin's structural stability and identity without any reference to market price.",
+   "rationale": "big_number has only one item on the board and this angle avoids the bear-market-conviction territory already used, giving the format a second, cleaner use.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"1 BTC = 1 BTC / The best stablecoin.\" headline tightened to the core equation, meaning unchanged, full line can sit in caption if preferred",
+   "subject": "Bitcoin still equals Bitcoin",
+   "target_feeling": "Calm, grounded conviction.",
+   "visual_direction": "Single large number treatment: '1' and 'BTC' as the display-size figure, with '=' as the one accent element in Relai orange. No chart, no object, no second device. Generous white space around the equation. Logo bottom right."
+  },
+  {
+   "caption": "If your time horizon is measured in decades, Bitcoin isn't risky. What's risky is not owning any. Zoom out.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "TIME DOES THE WORK",
+   "id": "V02",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"220\" font-family=\"sans-serif\" font-size=\"70\" text-anchor=\"middle\" fill=\"#3D3D3D\">TIME DOES THE WORK</text><rect x=\"430\" y=\"430\" width=\"220\" height=\"20\" fill=\"#BFBFBF\"/><rect x=\"430\" y=\"900\" width=\"220\" height=\"20\" fill=\"#BFBFBF\"/><path d=\"M440,450 L640,450 L540,675 Z\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"4\"/><path d=\"M440,900 L640,900 L540,675 Z\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"4\"/><line x1=\"540\" y1=\"660\" x2=\"540\" y2=\"760\" stroke=\"#111111\" stroke-width=\"6\"/><ellipse cx=\"540\" cy=\"860\" rx=\"60\" ry=\"20\" fill=\"#111111\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Bear silhouette with an orange arrow through it",
+   "needs_check": [],
+   "novelty": "New metaphor, time and patience, distinct from the existing melting, freezing, and bear-volatility metaphors already on the board.",
+   "purpose": "Reinforce the long-horizon conviction frame without touching price movement.",
+   "rationale": "single_prop only has two items and this gives the format a conviction-themed entry distinct from the existing inflation and volatility props.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"If your time horizon is measured in decades, Bitcoin isn't risky. What's risky is not owning any.\" used verbatim in the caption, headline is new copy carrying the same idea",
+   "subject": "Patience as Bitcoin's real edge",
+   "target_feeling": "Calm patience.",
+   "visual_direction": "Single object: an hourglass with sand mid-fall, nothing else in frame. Orange accent on the falling sand only. Plain background, no clock, no hands, no second prop. Logo bottom right."
+  },
+  {
+   "caption": "Five common excuses for not holding your own keys, each answered in one line. Self-custody isn't a technical skill. It's a habit anyone can build.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "myth_rebuttal",
+   "headline": "SELF-CUSTODY: THE EXCUSES, ANSWERED",
+   "id": "V03",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"150\" font-family=\"sans-serif\" font-size=\"46\" text-anchor=\"middle\" fill=\"#3D3D3D\">SELF-CUSTODY: THE EXCUSES, ANSWERED</text><text x=\"540\" y=\"420\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#BFBFBF\">“...”</text><text x=\"540\" y=\"500\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#111111\">REBUTTAL LINE</text><circle cx=\"480\" cy=\"1300\" r=\"8\" fill=\"#111111\"/><circle cx=\"510\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"570\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"600\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Bitcoin misconceptions debunked",
+   "needs_check": [],
+   "novelty": "Narrower scope than the general misconceptions carousel, objections specific to self-custody only, and uses direct objection-and-answer dialogue rather than the historical-failure angle already used in the recent self-custody history lesson brief.",
+   "purpose": "Address real friction points keeping users from moving Bitcoin into self-custody.",
+   "rationale": "myth_rebuttal has only two items and this gives it a sharply focused, product-relevant use that doesn't overlap with either existing myth carousel.",
+   "shape": "carousel",
+   "source_kind": "archive theme",
+   "source_ref": "recurring self-custody objection pattern across many approved lines, e.g. 'Not your keys not your bitcoin', 'If you don't self-custody your Bitcoin, you don't actually own any Bitcoin', 'Self-custody isn't the risky part. Letting someone else hold your keys is.'",
+   "subject": "common self-custody objections answered",
+   "target_feeling": "Reassured, it's simpler than I thought.",
+   "visual_direction": "Consistent slide template throughout: one excuse in quotes at top, one-line rebuttal directly under it, same type treatment every slide. Orange accent on the rebuttal line only. No imagery. Standalone single-image version for WhatsApp and X should pair the cover slide with the strongest one excuse-rebuttal pair."
+  },
+  {
+   "caption": "A real review from a Relai user, quoted exactly, with name and country, sourced from the App Store or Trustpilot. Needs the actual review text and a source link added before this goes to Paula.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "testimonial",
+   "headline": "PLACEHOLDER: INSERT VERIFIED 5-STAR REVIEW QUOTE",
+   "id": "V04",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"160\" font-family=\"sans-serif\" font-size=\"50\" text-anchor=\"middle\" fill=\"#3D3D3D\"><tspan x=\"540\" dy=\"0\">PLACEHOLDER: INSERT VERIFIED</tspan><tspan x=\"540\" dy=\"60\">5-STAR REVIEW QUOTE</tspan></text><text x=\"300\" y=\"450\" font-family=\"sans-serif\" font-size=\"140\" fill=\"#111111\">“</text><text x=\"540\" y=\"600\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#BFBFBF\">quote text placeholder line</text><text x=\"540\" y=\"660\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#3D3D3D\">Name, Country</text><rect x=\"500\" y=\"700\" width=\"80\" height=\"16\" fill=\"#BFBFBF\"/><circle cx=\"480\" cy=\"1300\" r=\"8\" fill=\"#111111\"/><circle cx=\"510\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"570\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Review of the week — Carousel (EN)",
+   "needs_check": [
+    "actual verified review text, reviewer name, country, and source URL, must not be invented",
+    "confirm the review has not already been used in a previous Review of the week post"
+   ],
+   "novelty": "Same proven template, genuinely new only once a fresh, unused review is sourced, flagged clearly rather than invented.",
+   "purpose": "Continue the proven testimonial series with fresh, unused social proof.",
+   "rationale": "Keeps a working, low-novelty format alive with real content rather than a repeat of invented copy.",
+   "shape": "carousel",
+   "source_kind": "format rerun",
+   "source_ref": "testimonial format, board item 'Review of the week — Carousel (EN)'",
+   "subject": "new verified customer review spotlight",
+   "target_feeling": "Trust through a real voice, not a brand claim.",
+   "visual_direction": "Single quote block per slide, name and country beneath it, source mark small and discreet. Orange accent on the opening quote mark only. Plain background, consistent with the existing Review of the week template."
+  },
+  {
+   "caption": "The auto-invest plan buys Bitcoin automatically on the schedule you choose, weekly or monthly, straight into your self-custodial wallet. Set it up once in the app, no more remembering to buy.",
+   "compliance": "unapproved",
+   "flags": [
+    "savings terminology, confirm 'auto-invest plan' wording is used on screen and nowhere does it read as 'savings plan' or imply yield or capital protection"
+   ],
+   "format": "phone_mockup",
+   "headline": "SET IT ONCE. LET IT RUN.",
+   "id": "V05",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"160\" font-family=\"sans-serif\" font-size=\"70\" text-anchor=\"middle\" fill=\"#3D3D3D\">SET IT ONCE. LET IT RUN.</text><rect x=\"340\" y=\"330\" width=\"400\" height=\"760\" rx=\"40\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><rect x=\"370\" y=\"380\" width=\"340\" height=\"600\" fill=\"#BFBFBF\"/><rect x=\"440\" y=\"920\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#111111\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "App update announcement – faster verification (IG)",
+   "needs_check": [
+    "confirm the current auto-invest plan setup screen UI is up to date for the screenshot",
+    "confirm on-screen copy matches the live app exactly, especially the term used for the plan"
+   ],
+   "novelty": "Evergreen feature education on the auto-invest plan mechanic, not a one-off release announcement.",
+   "purpose": "Drive awareness of the auto-invest plan feature with a clean, current product shot.",
+   "rationale": "Reuses a working, low-saturation format for a feature that benefits from repeat, calm explanation.",
+   "shape": "single image",
+   "source_kind": "format rerun",
+   "source_ref": "phone_mockup format, board item 'App update announcement – faster verification (IG)'",
+   "subject": "auto-invest plan setup screen",
+   "target_feeling": "Simplicity, confidence to start.",
+   "visual_direction": "One phone mockup showing the current auto-invest plan setup screen, headline set above or beside it. Orange accent limited to the in-app CTA button already visible on the screen. Plain background, nothing else added."
+  },
+  {
+   "caption": "Using Relai's own backtest tool: a fixed weekly amount in Bitcoin, same contribution, shown after 1, 3, and 5 years. Past results only, not a forecast of future returns.",
+   "compliance": "unapproved",
+   "flags": [
+    "MiCA forward-return framing risk if any slide or caption reads as implying future growth, must stay strictly historical"
+   ],
+   "format": "step_compounding",
+   "headline": "WATCH THE SATS ADD UP",
+   "id": "V06",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"160\" font-family=\"sans-serif\" font-size=\"60\" text-anchor=\"middle\" fill=\"#3D3D3D\">WATCH THE SATS ADD UP</text><text x=\"540\" y=\"500\" font-family=\"sans-serif\" font-size=\"50\" text-anchor=\"middle\" fill=\"#BFBFBF\">CHF 50</text><text x=\"540\" y=\"650\" font-family=\"sans-serif\" font-size=\"70\" text-anchor=\"middle\" fill=\"#111111\">0.00012 BTC</text><circle cx=\"420\" cy=\"1300\" r=\"8\" fill=\"#111111\"/><circle cx=\"450\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"480\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"510\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"570\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "DCA calculator: how small amounts add up over time",
+   "needs_check": [
+    "exact weekly or monthly contribution amount to use",
+    "verified backtest output figures for each interval from Relai's own tool, not approximated",
+    "confirm every slide stays strictly backward-looking with no forward-return implication"
+   ],
+   "novelty": "step_compounding shows the calculation advancing slide by slide as a carousel mechanic, pulled directly from Relai's own backtest tool, versus the existing single-image item built around a general trader statistic.",
+   "purpose": "Show the mechanic of consistent DCA accumulation using verified, backward-looking data, not an outcome promise.",
+   "rationale": "Opens a zero-count format with Relai's own data, filling a clear gap since the catalog flags this as unused.",
+   "shape": "carousel",
+   "source_kind": "archive theme",
+   "source_ref": "recurring stacking and consistency theme evidenced by approved lines like 'Everybody wants 1 bitcoin but nobody wants to stay patient and stack sats' and 'My investment strategy: just buy Bitcoin and do nothing'",
+   "subject": "DCA backtest growth over years",
+   "target_feeling": "Steady encouragement, small amounts really do add up.",
+   "visual_direction": "Same layout every slide: amount invested counter and resulting sats or BTC counter, advancing one interval per slide. Orange accent on the growing number only. No chart lines, no icons. Standalone single-image version for WhatsApp and X should pair the final slide with the opening contribution amount."
+  },
+  {
+   "caption": "A self-custodial wallet means your Bitcoin keys are yours alone. No bank, no exchange, no third party holds them for you. That's what hold your own keys actually means in practice.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "NOBODY ELSE HOLDS THIS KEY",
+   "id": "V07",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"160\" font-family=\"sans-serif\" font-size=\"56\" text-anchor=\"middle\" fill=\"#3D3D3D\">NOBODY ELSE HOLDS THIS KEY</text><path d=\"M300,900 Q540,1050 780,900 L780,950 Q540,1100 300,950 Z\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"820\" r=\"40\" fill=\"none\" stroke=\"#111111\" stroke-width=\"10\"/><rect x=\"540\" y=\"810\" width=\"140\" height=\"20\" fill=\"#111111\"/><rect x=\"640\" y=\"830\" width=\"20\" height=\"30\" fill=\"#111111\"/><rect x=\"680\" y=\"830\" width=\"20\" height=\"40\" fill=\"#111111\"/><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "No One Can Freeze It",
+   "needs_check": [],
+   "novelty": "Nearest existing uses an abstract freeze/hostage metaphor with no physical object shown. This one swaps in a literal, warm, tangible prop (a key in a hand) rather than a threat-based image, landing calmer and less confrontational.",
+   "purpose": "Make the abstract idea of self-custody concrete through one tangible object.",
+   "rationale": "Self-custody is Relai's core differentiator and single_prop is underused relative to versus and whatsapp_chat, this fills that gap with a fresh object instead of recombining the prison or ice metaphors already shipped.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "No single line behind this, built directly from the self-custody pillar of the brand to give the single_prop format a literal key metaphor it hasn't used yet.",
+   "subject": "a key resting in an open hand",
+   "target_feeling": "Quiet reassurance, this is simple and already in your hands.",
+   "visual_direction": "One object only: a single physical key resting in an open palm, shot plain and close. The key itself carries the one orange accent, everything else neutral and desaturated. No hand jewelry, no background clutter, no second prop. Generous white space around the frame. Logo bottom right."
+  },
+  {
+   "caption": "That's the hard cap on Bitcoin's supply. No more will ever exist, by design, written into the protocol since day one. Fiat currencies carry no such limit. This is a fact about how Bitcoin works, not a forecast about price.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "big_number",
+   "headline": "21,000,000",
+   "id": "V08",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"700\" font-family=\"sans-serif\" font-size=\"140\" text-anchor=\"middle\" fill=\"#3D3D3D\"><tspan fill=\"#111111\">2</tspan>1,000,000</text><rect x=\"950\" y=\"1290\" width=\"90\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Instagram post: Relai users are buying (bear market conviction)",
+   "needs_check": [],
+   "novelty": "The only other big_number on the board is a behavioral, conviction-framed stat about Relai users buying. This one is a static protocol fact with no market framing at all, closer to education than conviction messaging.",
+   "purpose": "Restate Bitcoin's fixed supply as a plain fact, for an audience that already knows it but still shares it.",
+   "rationale": "big_number has only one entry on the board despite being cheap to build, and the 21 million cap is Relai's most reusable, zero-risk fact, a clean candidate for the format's second outing.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "Tightened from the approved line \"Euro supply: ♾️ / Bitcoin supply: 21 million / Act accordingly.\" Dropped the euro comparison and the \"Act accordingly\" close since the big_number format wants a single figure, not a two-sided split, and \"act accordingly\" reads closer to a directive than this format should carry.",
+   "subject": "Bitcoin's fixed 21 million supply cap",
+   "target_feeling": "Calm, grounded certainty, a fact that doesn't need defending.",
+   "visual_direction": "The number 21,000,000 set at display size, dead center, nothing else on the image. One orange accent on the number itself, background plain white. No chart, no coin icon, no second element. Logo bottom right."
+  }
+ ],
+ "dropped_count": 2,
+ "generated_at": "2026-11-30 00:21 CET",
+ "mock_palette_is_placeholder": true,
+ "status": "unreviewed",
+ "week": "2026-W49"
+}
