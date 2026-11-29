@@ -1,0 +1,302 @@
+{
+ "batch_file": "weekly-suggester/batches/2026-W49.md",
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "dropped_count": 1,
+ "generated_at": "2026-11-30 00:13 CET",
+ "ranking_basis": "likes + (2 * reposts), 18 month half-life decay, weak proxy, no impression data",
+ "status": "unreviewed",
+ "suggestions": [
+  {
+   "brief": {
+    "caption": "El Salvador mines Bitcoin using geothermal energy from its volcanoes. What should miners elsewhere in Europe be using instead? Genuinely asking.",
+    "headline": "Mined with volcanoes.",
+    "purpose": "Spark curiosity about where Bitcoin's energy comes from and invite discussion on alternatives in Europe.",
+    "suggestion_id": "S01",
+    "target_feeling": "Curious, slightly provocative, not preachy.",
+    "visual_direction": "Two flat line-icon props side by side on white: a volcano icon labeled 'El Salvador' and a power-line pylon icon labeled 'Europe', connected by a single thin arrow pointing from one to the other. Relai orange fills only the volcano icon. Logo bottom right. Avoid literal lava or landscape illustration, keep both icons flat and the same simple style."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S01",
+   "rationale": "Highest-performing tweet in the batch (199 likes, 14 reposts), an open question format that invites replies without naming other cryptocurrencies or making price claims.",
+   "source_id": "1461785096244051970",
+   "text": "El Salvador mines Bitcoin with volcanoes.\nWhat should European miners use instead?",
+   "theme": "bitcoin mining energy",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "A prominent bank CEO has said more than once that Bitcoin has no intrinsic value. Bitcoin's response, if it had one: neither does that opinion.",
+    "headline": "No intrinsic value?",
+    "purpose": "Use a well known Bitcoin criticism to show Bitcoin's confidence without engaging in an argument.",
+    "suggestion_id": "S02",
+    "target_feeling": "Dry amusement, quiet confidence.",
+    "visual_direction": "Type treatment: two short speech-bubble shapes stacked vertically, each holding one line of text, no attribution on the image itself. Top bubble plain black outline, bottom bubble filled Relai orange. No portraits, no logos of other companies or people. Relai logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "names a specific individual"
+   ],
+   "id": "S02",
+   "rationale": "One of the highest-engagement posts (184 likes, 14 reposts), a format joke that keeps its bite without the banned terms.",
+   "source_id": "1466135512486453249",
+   "text": "Jamie Dimon says Bitcoin has no intrinsic value.\nBitcoin says the same about that opinion.",
+   "theme": "bitcoin criticism response",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "The Swiss National Bank holds gold, foreign currencies and other reserve assets. Bitcoin isn't one of them yet. More central banks worldwide are starting to ask why.",
+    "headline": "Still no Bitcoin reserve.",
+    "purpose": "Highlight a live, factual gap in Swiss central bank reserves and let the audience draw the implication.",
+    "suggestion_id": "S03",
+    "target_feeling": "Thought-provoking, slightly pointed, not political.",
+    "visual_direction": "Simple type list on white: three or four reserve asset labels stacked (for example Gold, USD, EUR), with 'Bitcoin?' as the last line set in Relai orange with a question mark. No chart, no bars, just a vertical list treatment. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "unverified trend claim"
+   ],
+   "id": "S03",
+   "rationale": "Strong original performance (187 likes, 8 reposts), reframed away from the hype term 'NGMI' into a calmer institutional observation.",
+   "source_id": "1520019439848235009",
+   "text": "The Swiss National Bank still doesn't hold Bitcoin as a reserve asset.\nMore central banks are starting to ask why not.",
+   "theme": "central banks bitcoin reserve",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Price swings feel different when you measure in dollars or euros. Denominated in Bitcoin, the number never moves. 1 BTC is still 1 BTC, whatever the price does.",
+    "headline": "1 BTC = 1 BTC.",
+    "purpose": "Reinforce the Bitcoin-denominated mindset as a way to sit through price volatility.",
+    "suggestion_id": "S04",
+    "target_feeling": "Grounding, calm.",
+    "visual_direction": "Large centered type treatment: '1 BTC = 1 BTC' in bold, with the equals sign set in Relai orange. No chart, no price line, no secondary text on the image. Generous white space around it. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S04",
+   "rationale": "Solid engagement (110 likes, 9 reposts) on the 'think in Bitcoin' mechanic, kept but dropped the 'protect from crashes' framing that read as a safety guarantee.",
+   "source_id": "1599474617202114562",
+   "text": "Price swings hit differently when you measure in Bitcoin.\n1 BTC is still 1 BTC, no matter what happens to the price.",
+   "theme": "bitcoin denomination mindset",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Every time a central bank announces another round of money printing, it quietly makes the case for a currency with a fixed supply. Some people are listening.",
+    "headline": "Printing money, marketing Bitcoin.",
+    "purpose": "Make the inflation-hedge case through a concrete contrast rather than a claim.",
+    "suggestion_id": "S05",
+    "target_feeling": "Wry, a little sharp.",
+    "visual_direction": "Simple prop comparison: a flat printing-press icon on the left, a Bitcoin symbol on the right, connected by a single arrow. Relai orange fills only the Bitcoin symbol. Logo bottom right. Avoid cash illustration or banknote imagery."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S05",
+   "rationale": "Recurring macro theme across the archive (printing/central banks appears in several top posts) with decent original engagement (89 likes, 13 reposts).",
+   "source_id": "1640398776996364288",
+   "text": "Central bankers are some of Bitcoin's best marketers.\nEvery new round of printing makes the case for us.",
+   "theme": "central bank printing",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Open to anyone with an internet connection, no branch hours, no holidays, no approval needed. That's just how Bitcoin works.",
+    "headline": "Banking that never closes.",
+    "purpose": "Explain Bitcoin's always-on, permissionless nature in one concrete image.",
+    "suggestion_id": "S06",
+    "target_feeling": "Simple, matter of fact.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S06",
+   "rationale": "Good engagement relative to length (72 likes, 11 reposts) on a clean accessibility mechanic with no price language.",
+   "source_id": "1699475297173713350",
+   "text": "Banking that never closes, open to anyone with an internet connection.\nThat's just Bitcoin.",
+   "theme": "bitcoin accessibility",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Some people hold Bitcoin the way others hold insurance: not because they expect the worst, but because they'd rather be covered if it happens. We get it.",
+    "headline": "Insurance against distrust.",
+    "purpose": "Name the insurance-against-distrust framing some users already hold, without pushing it as advice.",
+    "suggestion_id": "S07",
+    "target_feeling": "Understanding, low key.",
+    "visual_direction": "Single flat shield icon centered on white, outline only, with a small Bitcoin symbol inside it in Relai orange. No other elements. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "insurance/safety framing"
+   ],
+   "id": "S07",
+   "rationale": "Decent original traction (69 likes, 4 reposts) on the insurance framing, softened from a declarative claim to a 'some people' education frame.",
+   "source_id": "1832801064816443660",
+   "text": "Some people treat Bitcoin like insurance against a system they don't trust.\nWe get it.",
+   "theme": "bitcoin as hedge",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Long-term holders rarely regret buying Bitcoin. The regret usually shows up when people try to time the market instead.",
+    "headline": "Holding beats trading.",
+    "purpose": "Contrast the experience of holding versus trading Bitcoin using a simple visual, not a performance claim.",
+    "suggestion_id": "S08",
+    "target_feeling": "Reassuring toward patience.",
+    "visual_direction": "Two simple line charts side by side, no axis numbers: left line is smooth and gently rising, labeled 'hold'. Right line is jagged and choppy, labeled 'trade'. Relai orange used only on the smooth 'hold' line. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "past-performance claim"
+   ],
+   "id": "S08",
+   "rationale": "Original line performed well (61 likes, 6 reposts) but relied on an unverifiable claim about Relai users specifically; generalized to drop the testimonial-style statistic.",
+   "source_id": "1825887258005877093",
+   "text": "Long-term holders rarely regret buying Bitcoin.\nThe regret usually shows up when people try to trade it.",
+   "theme": "holding vs trading",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin doesn't win through noise or headlines. It wins by quietly attracting people who think long term.",
+    "headline": "Bitcoin doesn't need hype.",
+    "purpose": "Frame Bitcoin adoption as a slow, conviction-driven process rather than a hype cycle.",
+    "suggestion_id": "S09",
+    "target_feeling": "Steady, confident.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S09",
+   "rationale": "Original scored well on its claim about Bitcoin's staying power; rewritten to drop the vague superlative and ground it in the long-term conviction framing the skill favors.",
+   "source_id": "1799794576460255252",
+   "text": "Bitcoin doesn't win through hype.\nIt wins because it keeps attracting people who think long term.",
+   "theme": "bitcoin adoption philosophy",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "21 million Bitcoin will ever exist. Every other currency can be printed again, any time a central bank decides to.",
+    "headline": "21 million. Forever.",
+    "purpose": "State the fixed supply mechanic plainly as the core differentiator from fiat currency.",
+    "suggestion_id": "S10",
+    "target_feeling": "Firm, factual, confident.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S10",
+   "rationale": "The archive returns again and again to central banks and money printing as a contrast point. This gives that theme a plain, factual mechanic instead of a prediction.",
+   "source_id": null,
+   "text": "21 million Bitcoin will ever exist.\nEvery other currency can print more, any time it wants.",
+   "theme": "fixed supply inflation",
+   "type": "new"
+  },
+  {
+   "brief": {
+    "caption": "Most skeptics never sit down and research Bitcoin properly. They just quietly notice, a few years later, that they still haven't bought any.",
+    "headline": "Quiet converts.",
+    "purpose": "Capture the quiet, slow-burn way skepticism toward Bitcoin tends to erode over time.",
+    "suggestion_id": "S11",
+    "target_feeling": "Knowing, a little funny.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S11",
+   "rationale": "Skeptics turning into buyers is a recurring beat in the archive. This version keeps the wink without mocking anyone for being wrong.",
+   "source_id": null,
+   "text": "Most skeptics don't research Bitcoin.\nThey just quietly notice they still haven't bought any.",
+   "theme": "skeptic conversion",
+   "type": "new"
+  },
+  {
+   "brief": {
+    "caption": "A password can be reset by a support team, a company, or an attacker. A key you hold alone, in a self-custodial wallet, can't be.",
+    "headline": "A key no one else holds.",
+    "purpose": "Explain the core self-custody mechanic: a key no one else can reset.",
+    "suggestion_id": "S12",
+    "target_feeling": "Secure, clear-headed.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "security/safety framing worth a compliance glance even though it describes a technical fact, not an investment outcome"
+   ],
+   "id": "S12",
+   "rationale": "Self-custody and holding your own keys shows up often as a conviction line. This gives it a concrete, comparable mechanic instead of a slogan.",
+   "source_id": null,
+   "text": "A password can be reset by someone else.\nA key you hold alone can't be.",
+   "theme": "self-custody mechanic",
+   "type": "new"
+  },
+  {
+   "brief": {
+    "caption": "DCA doesn't try to call the bottom. It buys a small, fixed amount of Bitcoin on the same day, every week, regardless of price.",
+    "headline": "Same day. Every week.",
+    "purpose": "Show the DCA mechanic concretely: small, same-day, recurring purchases, not market timing.",
+    "suggestion_id": "S13",
+    "target_feeling": "Simple, procedural, calm.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S13",
+   "rationale": "Several archive posts gesture at timing and regret. This shows the actual mechanic instead, which the skill asks for over outcome talk.",
+   "source_id": null,
+   "text": "DCA doesn't try to call the bottom.\nIt just buys a small amount, on the same day, every week.",
+   "theme": "dca mechanic",
+   "type": "new"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin doesn't ask you to react to every headline. It asks you to zoom out.",
+    "headline": "Zoom out.",
+    "purpose": "Reinforce the zoom-out mindset as a response to short-term news and price noise.",
+    "suggestion_id": "S14",
+    "target_feeling": "Calming, long-term.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S14",
+   "rationale": "Long-term conviction language recurs across the strongest posts, usually tied to reserve currency talk. This keeps the conviction without the forward-looking claim.",
+   "source_id": null,
+   "text": "Bitcoin doesn't ask you to react to the news.\nIt asks you to zoom out.",
+   "theme": "zoom out conviction",
+   "type": "new"
+  },
+  {
+   "brief": {
+    "caption": "Stack enough sats, on a regular schedule, and the math starts to feel less like luck and more like a habit.",
+    "headline": "Sats add up.",
+    "purpose": "Make the stacking-sats habit feel tangible and cumulative rather than lucky.",
+    "suggestion_id": "S15",
+    "target_feeling": "Satisfying, habit-forming.",
+    "visual_direction": "placeholder"
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S15",
+   "rationale": "Playful, meme-adjacent lines perform well in the archive. This keeps the lightness while tying it to consistency rather than a price outcome.",
+   "source_id": null,
+   "text": "Stack enough sats and the math starts to feel less like luck, more like a habit.",
+   "theme": "stacking sats habit",
+   "type": "new"
+  }
+ ],
+ "week": "2026-W49"
+}
