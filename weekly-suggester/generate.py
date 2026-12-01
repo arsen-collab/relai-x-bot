@@ -569,14 +569,16 @@ def main():
         used_sources, "rewrites",
     )
 
-    print("\nNet new:")
-    existing = set(evergreen_texts) | {normalize(r["text"]) for r in rewrites}
-    net_new, dropped_b = collect(
-        api_key, system_text,
-        lambda need, avoid: new_prompt(need, reference, avoid),
-        config.NET_NEW, existing, drop_checks, flag_checks,
-        used_sources, "net new",
-    )
+    net_new, dropped_b = [], []
+    if config.NET_NEW > 0:
+        print("\nNet new:")
+        existing = set(evergreen_texts) | {normalize(r["text"]) for r in rewrites}
+        net_new, dropped_b = collect(
+            api_key, system_text,
+            lambda need, avoid: new_prompt(need, reference, avoid),
+            config.NET_NEW, existing, drop_checks, flag_checks,
+            used_sources, "net new",
+        )
 
     suggestions = rewrites + net_new
     if not suggestions:

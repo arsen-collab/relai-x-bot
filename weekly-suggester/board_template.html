@@ -608,8 +608,9 @@
   var rewrites = items.filter(function (s) { return s.type === 'rewrite'; }).length;
   document.getElementById('bar-title').textContent = 'Week ' + WEEKNO + ' X batch';
   document.getElementById('intro-h1').textContent = 'Week ' + WEEKNO + ': ' + items.length + ' lines to triage';
-  document.getElementById('intro-mix').textContent = rewrites + ' rewrites of your best-performing archive posts, ' +
-    (items.length - rewrites) + ' written fresh. Each rewrite shows the tweet it came from, and how that tweet did.';
+  document.getElementById('intro-mix').textContent = rewrites + ' rewrites of your best-performing archive posts' +
+    (items.length > rewrites ? ', ' + (items.length - rewrites) + ' written fresh' : '') +
+    '. Each rewrite shows the tweet it came from, and how that tweet did.';
 
   var host = document.getElementById('cards');
 

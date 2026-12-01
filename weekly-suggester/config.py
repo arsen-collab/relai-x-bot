@@ -63,8 +63,11 @@ LANGUAGES = ["en"]
 # Sonnet: drafting against a clear spec, not ambiguous reasoning.
 MODEL = "claude-sonnet-5"
 
-REWRITES = 9
-NET_NEW = 6
+# Rewrites only, decided by Arsen on 1 Dec 2026: net-new lines were not good
+# enough. Every card shows the archive tweet it came from, with an editable
+# rewrite. Set NET_NEW above 0 to bring net-new lines back.
+REWRITES = 15
+NET_NEW = 0
 
 # Suggestions failing a mechanical check are dropped and re-requested, never
 # softened. This caps the re-request rounds so a bad run cannot spin.

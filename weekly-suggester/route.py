@@ -5,25 +5,17 @@ Weekly X suggester - route a reviewed batch.
 Takes the decisions JSON saved from the review board and files every
 mechanical outcome in one pass:
 
-  post   -> queued/YYYY-Www.md, at Compliance: unapproved
+  post   -> fresh.txt, posts in queue order
   cut    -> state/rejected.json
   image  -> printed as a brief payload, for the design-brief-creator skill
 
 Edited lines are filed as edited. The original is kept beside them so a
 change is never silent.
 
-Two routes for copy, decided by Arsen on 2026-09-03:
-
-  A rewrite of a tweet already published from @relai_app carries his standing
-  approval, so it goes straight into fresh.txt and posts within two days.
-  A net-new line has never been published and still waits for Guglielmo in
-  queued/, at Compliance: unapproved.
-
-  A line bound for fresh.txt is re-checked against config.DROP_CHECKS and
-  FLAG_CHECKS first, because copy is editable on the review board and an edit
-  can introduce a violation the batch never had. Anything that trips a check
-  is diverted to queued/ with the reason, never softened and never dropped
-  silently.
+No compliance holds, decided by Arsen on 1 Dec 2026: the content is
+pre-approved by Guglielmo, so every post pick goes to fresh.txt. A line is
+held in queued/ only when it would break the posting bot: empty, over 280
+characters, or starting with "# " (read as a comment).
 
   It never touches evergreen.txt.
 
@@ -175,8 +167,9 @@ def main():
             # post_fresh.py reads "# " lines as comments, so it would sit
             # in fresh.txt and never post. "#Bitcoin" is a hashtag and fine.
             reasons.append('starts with "# ", the posting bot would read it as a comment')
-        reasons += [label for label, pat in drop_checks if pat.search(item["text"])]
-        reasons += [label for label, pat in flag_checks if pat.search(item["text"])]
+        # No compliance holds, decided by Arsen on 1 Dec 2026: the content is
+        # pre-approved by Guglielmo. Only breakage that would stop the posting
+        # bot is caught here.
         if len(item["text"]) > 280:
             reasons.append("over 280 chars")
         return reasons
@@ -184,9 +177,6 @@ def main():
     posts = [d for d in decisions if d["action"] == "post"]
     promote, hold = [], []
     for item in posts:
-        if kinds.get(item["id"]) != "rewrite":
-            hold.append((item, ["net new, needs compliance sign-off"]))
-            continue
         reasons = gate(item)
         if reasons:
             hold.append((item, reasons))
@@ -233,8 +223,8 @@ def main():
         if lines:
             with open(FRESH_FILE, "a", encoding="utf-8") as fh:
                 fh.write("\n".join(lines) + "\n")
-            print(f"  {len(lines)} approved rewrite(s) -> fresh.txt: {', '.join(added)}")
-            print("    These post publicly within two days.")
+            print(f"  {len(lines)} line(s) -> fresh.txt: {', '.join(added)}")
+            print("    These post publicly in queue order, one every other day.")
 
     if hold:
         print(f"  {len(hold)} held for sign-off:")
@@ -306,8 +296,7 @@ def main():
     if images:
         print("Design briefs are NOT created by this script. Create them from "
               "the payload above with the design-brief-creator skill.")
-    print("Approved rewrites are in fresh.txt and will post. Everything in "
-          "queued/ needs sign-off first. evergreen.txt is never touched.")
+    print("Picks are in fresh.txt and will post. evergreen.txt is never touched.")
 
 
 if __name__ == "__main__":

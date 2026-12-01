@@ -157,8 +157,6 @@ Then in a chat session:
   appears. No German either; the skill translates at filing time, from
   whatever the English says then, which is what stops the two drifting after
   an edit on the board.
-- **make, and it carries a flag**: held in `queued/YYYY-Www.md`. Not sent to
-  Paula. Nothing reads that file.
 - **cut**: recorded in `state/rejected.json` so it never comes back.
 
 Edits are filed as edits, with the original kept beside them, so a change is
@@ -166,22 +164,11 @@ never silent. Routing is idempotent per submission: `state/routed.json` stamps
 the week, and briefs are tracked per concept, so shipping a review twice does
 not leave Paula two of the same job.
 
-## Why a flag holds a visual but not a copy rewrite
+## No compliance holds
 
-`weekly-suggester/route.py` promotes a rewrite of an already-published tweet
-straight into `fresh.txt`, on Arsen's standing approval as Marketing Lead. That
-rests on the source line having already gone out from the account.
-
-A visual concept has no such source. It is a new asset, and under
-**MiCA Art. 66** the flagged terms need written compliance approval before it
-goes live, not after Paula has built it. So a flagged concept stops at
-`queued/` and Guglielmo sees it first. Savings terminology always lands there.
-This matches `skills/design-brief-creator/SKILL.md`, which stops to ask when a
-line carries a compliance flag.
-
-`route.py` re-runs `DROP_CHECKS` and `FLAG_CHECKS` on the headline and caption
-before anything goes out, because both are editable on the board and an edit
-can introduce a term the batch never had.
+Decided by Arsen on 1 Dec 2026: the content is pre-approved by Guglielmo. A
+make goes to Paula whatever flags it carries. Only a headline too long to set
+is held in `queued/`. The board's Send to Paula button follows the same rule.
 
 ## The mechanical checks are a net, not approval
 

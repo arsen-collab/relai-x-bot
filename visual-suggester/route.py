@@ -175,11 +175,9 @@ def main():
         review board, so an edit can introduce a term the batch never had.
         """
         published = f"{item.get('headline', '')}\n{item.get('caption', '')}"
-        reasons = [label for label, pattern in drop_checks if pattern.search(published)]
-        reasons += [label for label, pattern in flag_checks if pattern.search(published)]
-        # Flags the generator recorded, which include the model's own honest
-        # judgment calls that no regex would catch.
-        reasons += [f for f in (by_id.get(item["id"], {}).get("flags") or [])]
+        # No compliance holds, decided by Arsen on 1 Dec 2026: the content is
+        # pre-approved by Guglielmo. Only a headline too long to set is caught.
+        reasons = []
         if len(item.get("headline", "")) > config.MAX_HEADLINE_CHARS:
             reasons.append(f"headline over {config.MAX_HEADLINE_CHARS} chars")
         return sorted(set(reasons))

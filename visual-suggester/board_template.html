@@ -372,12 +372,10 @@
     <p>
       Send to Paula files the task on her Design board in one click, sketch
       attached, with the German translated at that moment. Save decisions is
-      still there for the record and for held concepts.
+      still there for the record.
     </p>
     <p>
-      A concept marked make with a compliance flag on it does not go to the
-      designer. It is held for written sign-off first. Cuts are recorded so the
-      same concept is not proposed again.
+      Cuts are recorded so the same concept is not proposed again.
     </p>
     <p>
       The sketches are rough thumbnails for judging composition, and they are
@@ -517,12 +515,8 @@
   }
 
   function holdReasons(c, s) {
-    const text = s.headline + "\n" + s.caption;
     const out = [];
-    const rx = (p) => { try { return new RegExp(p, "i"); } catch (e) { return null; } };
-    for (const [label, p] of (BATCH.checks?.drop || [])) { const r = rx(p); if (r && r.test(text)) out.push(label); }
-    for (const [label, p] of (BATCH.checks?.flag || [])) { const r = rx(p); if (r && r.test(text)) out.push(label); }
-    for (const f of c.flags || []) out.push(f);
+    // No compliance holds, decided by Arsen on 1 Dec 2026: pre-approved by Guglielmo.
     const max = BATCH.checks?.max_headline;
     if (max && s.headline.length > max) out.push("headline over " + max + " chars");
     return [...new Set(out)].sort();
@@ -581,7 +575,7 @@
   async function sendToPaula(c, setStatus) {
     const s = state.get(c.id);
     const reasons = holdReasons(c, s);
-    if (reasons.length) throw new Error("Held, not sent: " + reasons.join(", "));
+    if (reasons.length) throw new Error("Not sent: " + reasons.join(", "));
     const mcp = await claude.use("mcp");
     if (!mcp) throw new Error("Notion is not available in this view");
 
@@ -675,7 +669,7 @@
       btn.disabled = !make || reasons.length > 0;
       if (reasons.length && make) {
         status.className = "status err";
-        status.textContent = "Held for written sign-off, not sent: " + reasons.join(", ");
+        status.textContent = "Not sendable: " + reasons.join(", ");
       } else if (!make) {
         status.className = "status";
         status.textContent = "Tick make to send";
@@ -832,15 +826,6 @@
     noteWrap.append(noteLabel, note);
     body.append(noteWrap);
 
-    if ((c.flags || []).length) {
-      const gate = el("div", "gate");
-      gate.innerHTML = "<b>Held if you mark this make.</b> ";
-      gate.append(document.createTextNode(
-        "It carries " + c.flags.join(", ") + ", which needs written compliance "
-        + "sign-off before the asset is built. It goes to queued/, not to the designer."
-      ));
-      body.append(gate);
-    }
 
     node.append(sketch, body);
     return node;

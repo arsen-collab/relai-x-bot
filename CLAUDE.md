@@ -91,8 +91,10 @@ Anything in it posts publicly with no further review. It is not mirrored to
 
 ### Weekly X suggester
 
-`weekly-suggester/`. Drafts 15 suggestions a week from the X archive for
-manual review. Does not post. See `weekly-suggester/README.md`.
+`weekly-suggester/`. Drafts 15 rewrites a week from the X archive for
+manual review: each card shows the old tweet and a new editable version. No
+net-new lines since 1 Dec 2026 (`config.NET_NEW = 0`), Arsen's call: they were
+not good enough. Does not post. See `weekly-suggester/README.md`.
 
 | File | When | What |
 |---|---|---|
@@ -186,9 +188,7 @@ visuals": find Design board tasks whose notes say "Visual suggester, week",
 run `record.py` for each). Until then the suggester can re-propose it.
 `route.py` stays for held concepts and for the record.
 
-**A flagged concept never reaches Paula.** Unlike an X rewrite, a visual has
-no already-published source line, so the standing approval does not reach it.
-It stops in `queued/` for written sign-off. See Compliance below.
+**Flagged concepts reach Paula too, since 1 Dec 2026.** See Compliance below.
 
 ### Shared modules
 
@@ -406,20 +406,16 @@ not misleading. Forward-looking return or price projections engage
 
 - Never add, edit or reword content in `evergreen.txt` or `fresh.txt` without
   being asked. The evergreen pool went through Compliance review as a specific
-  list, and `fresh.txt` posts within two days with no further gate.
-- **Standing approval for archive rewrites, decided by Arsen on 3 Sep 2026.**
-  A suggestion that rewrites a tweet already published from @relai_app carries
-  his approval as Marketing Lead, so `route.py` promotes it into `fresh.txt`
-  automatically and it posts within two days. A net-new line has never been
-  published and still waits for Guglielmo in `weekly-suggester/queued/`.
-  This narrows the prior control; it does not remove it. Under **MiCA Art. 66**
-  the rewrite path rests on the source line already having gone out from the
-  account, so if that premise stops holding, the split stops being defensible.
-- `route.py` re-runs `DROP_CHECKS` and `FLAG_CHECKS` on any line bound for
-  `fresh.txt`. Copy is editable on the review board, so an edit can introduce
-  a violation the batch never had. A line that trips a check is diverted to
-  `queued/` with the reason recorded, never softened. Savings terminology
-  always diverts: it needs written approval regardless of who wrote the line.
+  list, and `fresh.txt` posts in queue order with no further gate.
+- **No compliance holds, decided by Arsen on 1 Dec 2026.** He states the
+  content is pre-approved by Guglielmo. Every post pick from the X board goes
+  straight into `fresh.txt`, edited or not, flagged or not, and every make on
+  the visual board goes to Paula. Both `route.py` files hold a line only when
+  it would break the bot (empty, over 280 chars, starts with `# `) or a
+  headline too long to set. This replaces the 3 Sep 2026 rewrite-only
+  standing approval and the visual hold. Do not raise compliance flags in
+  chat or put holds back unless Arsen asks. The pre-approval is recorded here
+  on Arsen's word; Guglielmo's written sign-off is not in this repo.
 - `evergreen.txt` is manually mirrored into the sibling `relai-threads-bot`
   repo (its own pool, not a live fetch, so it can run independently once
   private). Any change here needs the same change brought over there too,
@@ -432,11 +428,6 @@ not misleading. Forward-looking return or price projections engage
   individual line additions over by hand instead. The two rotations are no
   longer in step and are not meant to be; `relai-threads-bot` has its own
   `SHUFFLE_SEED`. See that repo's CLAUDE.md under "Pool source".
-- Flag regulatory exposure explicitly with the regulator and article. Flag it
-  once, state the specific change needed, then move on. Do not repeat flags
-  or add generic caution.
-- Anything touching public copy is an advisory draft. Guglielmo in Compliance
-  reviews before it goes live.
 - **The CEO monthly bot posts a factual comparative claim naming another
   company.** Under **MiCA Art. 66(2)** "Relai holds more Bitcoin than X" needs
   Relai to hold Bitcoin itself, and X to hold none, which is why every
@@ -452,20 +443,10 @@ not misleading. Forward-looking return or price projections engage
   for example the weekly check lapses, put an approval gate back.
 - New third-party services are ICT dependencies under **DORA** and need a
   register entry. Mention it once when introducing one.
-- The weekly suggester produces advisory drafts only. It writes to
-  `weekly-suggester/batches/` and `state/`, never to a file a posting bot
-  reads. Every suggestion starts at `Compliance: unapproved` and the queue
-  gate is how MiCA Art. 66 gets enforced. Do not remove either.
-- **The visual suggester holds every flagged concept, with no rewrite path.**
-  The 3 Sep 2026 standing approval narrows the copy control because the source
-  line already went out from @relai_app. A visual concept has no such source:
-  it is a new asset, so under **MiCA Art. 66** the flagged terms need written
-  approval before it goes live, not after Paula has built it. A flagged
-  concept stops in `visual-suggester/queued/` and Guglielmo sees it first.
-  Do not extend the rewrite path to visuals; the premise it rests on is
-  absent. `route.py` re-runs both check sets on the headline and caption
-  first, because both are editable on the review board.
-- Sending an unflagged concept to Paula's board is not publication. A Notion
+- The weekly suggester itself writes to `weekly-suggester/batches/` and
+  `state/` only, never to a file a posting bot reads. Your Ship it plus
+  `route.py` is what moves a line into `fresh.txt`.
+- Sending a concept to Paula's board is not publication. A Notion
   task is internal work, and what she builds is reviewed before it posts.
 - Every visual concept carries a `needs_check` list: the figures, prices and
   dates a human must verify before the asset is built. Carry it into the
@@ -479,10 +460,6 @@ not misleading. Forward-looking return or price projections engage
   `visual-suggester/record.py`, whatever the entry point. It is step 6 of the
   design skill. This is the record of what Relai has already made, so an
   unrecorded brief comes back as a suggestion a week later.
-- Suggestions using Savings, Sparen or Sparplan are auto-flagged and need
-  written compliance approval before going live. The flag is not a
-  resolution. A clean mechanical check is not approval either; the regex
-  checks cover only the hard rules a pattern can decide.
 
 ---
 
