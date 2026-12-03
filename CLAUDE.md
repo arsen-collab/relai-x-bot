@@ -60,7 +60,7 @@ First Tuesday, 13:58 Zurich. See `ceo-monthly/README.md`.
   signed off the wording once and Arsen monitors the account weekly. A Slack
   heads-up goes out 3 days before with the tweet and the BitcoinTreasuries
   link; no action needed. To stop a post, disable the workflow before the
-  post time. An edit to `TEMPLATE` or the list posts as written.
+  post time and keep it off through the catch-up days. An edit to `TEMPLATE` or the list posts as written.
 - **It posts only with `CEO_*` secrets.** The workflow maps them onto the
   names `x_api.py` reads, so `x_api.py` is unchanged. The run stops if they
   match @relai_app's token.
@@ -70,6 +70,12 @@ First Tuesday, 13:58 Zurich. See `ceo-monthly/README.md`.
   16 Nov 2026 is in git, in the removed `approvals.txt`.
 - **The cron slots are tied to 13:58.** Moving `POST_HOUR`/`POST_MINUTE` needs
   new cron lines; the preview warns when none lands within an hour.
+- **A missed post day carries over, added 3 Dec 2026.** GitHub was starting
+  runs 10 to 22 hours late, enough to miss 20:00. The next run between 09:00
+  and 20:00 posts it, for up to `CATCH_UP_DAYS` (3) days; only then does the
+  "did not go out" Slack message fire. Stopping a post therefore means
+  keeping the workflow disabled until that window ends. `julian-x-bot` got
+  the same carry-over the same day, with a `posted.txt` log.
 - Every public tweet it makes is a Relai marketing communication under
   **MiCA Art. 66**, same as @relai_app. See Compliance.
 

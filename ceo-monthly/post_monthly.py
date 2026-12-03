@@ -18,7 +18,9 @@ Rotation:
 
 Reliability, same pattern as the other bots:
   Four cron slots a day, any of which can act. Every other day each run exits
-  before any API call. Before posting, posted.txt is checked, then the
+  before any API call. A post day with no run before the cutoff carries over:
+  the next run between config.CATCH_UP_START_HOUR and the cutoff posts it, for
+  up to config.CATCH_UP_DAYS days. GitHub starts runs 10 to 22 hours late. Before posting, posted.txt is checked, then the
   account's recent posts for the exact text. notices.txt records which Slack
   messages already went out, so four slots send one message, not four.
 
@@ -247,8 +249,8 @@ def missed_message(ym, company, tweet):
     when = post_datetime(ym)
     return "\n".join([
         f"*Julian's monthly X post for {when:%B %Y} did not go out.*",
-        f"No scheduled run got through on {human_date(when)} before "
-        f"{config.HARD_CUTOFF_HOUR}:00 Zurich.",
+        f"No scheduled run got through between {human_date(when)} {when:%H:%M} and "
+        f"{human_date(catch_up_deadline(ym))} {config.HARD_CUTOFF_HOUR}:00 Zurich.",
         f">{tweet}",
         "",
         f"To post it now: action post_now, month {month_str(ym)}, untick dry run: "
@@ -336,6 +338,13 @@ def maybe_heads_up(ym, today, dry_run):
     send_notice(ym, "heads_up", heads_up_message(ym, company, build_tweet(company)), dry_run)
 
 
+def catch_up_deadline(ym):
+    """The last moment a missed post can still go out."""
+    last_day = post_datetime(ym).date() + timedelta(days=config.CATCH_UP_DAYS)
+    return datetime(last_day.year, last_day.month, last_day.day,
+                    config.HARD_CUTOFF_HOUR, tzinfo=TZ)
+
+
 def maybe_post(ym, now, dry_run):
     when = post_datetime(ym)
     if now.date() < when.date():
@@ -354,10 +363,19 @@ def maybe_post(ym, now, dry_run):
     company = company_for(ym)
     tweet = build_tweet(company)
 
-    if now.date() != when.date() or now.hour >= config.HARD_CUTOFF_HOUR:
-        print("Past the post day's cutoff. Not posting.")
+    if now >= catch_up_deadline(ym):
+        print("Past the last catch-up day. Not posting.")
         send_notice(ym, "missed", missed_message(ym, company, tweet), dry_run)
         return
+    if now.hour >= config.HARD_CUTOFF_HOUR:
+        print(f"Past {config.HARD_CUTOFF_HOUR}:00. Tries again on the next run after "
+              f"{config.CATCH_UP_START_HOUR}:00.")
+        return
+    if now.date() != when.date():
+        if now.hour < config.CATCH_UP_START_HOUR:
+            print(f"Catching up, but not before {config.CATCH_UP_START_HOUR}:00.")
+            return
+        print(f"Catching up: missed on {human_date(when)}, posting now.")
 
     publish(ym, tweet, dry_run)
 

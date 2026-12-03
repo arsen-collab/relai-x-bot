@@ -52,12 +52,17 @@ everything.
    needed.
 2. **On the post date from 13:58 Zurich** it posts, and you get a Slack
    message with the link.
-3. **No run got through before 20:00** (GitHub's scheduler runs late on this
-   repo): nothing posts, and the Slack message tells you to use `post_now`.
+3. **No run got through before 20:00 on the post day** (GitHub starts runs
+   10 to 22 hours late on this repo): it carries over. The next run between
+   09:00 and 20:00 posts it, for up to 3 days after the post day
+   (`CATCH_UP_DAYS`). Nothing posts overnight.
+4. **Still nothing by 20:00 on the third day after:** nothing posts, and the
+   Slack message tells you to use `post_now`.
 
 **To stop a post:** GitHub, Actions, *CEO Monthly Tweet*, the `...` menu,
-*Disable workflow*. Do it before 13:58 on the post day, and enable it again
-afterwards. Disabling skips that month; it does not shift the rotation.
+*Disable workflow*. Do it before 13:58 on the post day, and keep it disabled
+until after 20:00 on the third day after, or it posts late when you enable it
+again. Disabling skips that month; it does not shift the rotation.
 
 **To drop a company for good:** set `active` to `False` in `config.py`. That
 does re-map the following months, see above.

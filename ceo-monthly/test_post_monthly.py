@@ -119,7 +119,8 @@ class WithLogs(unittest.TestCase):
         patches = [
             mock.patch.multiple(config, START_YEAR=2026, START_MONTH=12, POST_WEEKDAY=1,
                                 POST_WEEK=1, POST_HOUR=13, POST_MINUTE=58,
-                                HEADS_UP_DAYS=3, HARD_CUTOFF_HOUR=20),
+                                HEADS_UP_DAYS=3, HARD_CUTOFF_HOUR=20,
+                                CATCH_UP_DAYS=3, CATCH_UP_START_HOUR=9),
             mock.patch.object(pm, "commit"),
             mock.patch.object(pm, "send_slack"),
             mock.patch.object(pm.x_api, "get_credentials", return_value={}),
@@ -180,12 +181,34 @@ class HeadsUpAndTiming(WithLogs):
         self.post.assert_not_called()
         self.slack.assert_not_called()
 
-    def test_past_cutoff_sends_missed_once_and_does_not_post(self):
+    def test_past_cutoff_on_post_day_waits_without_notice(self):
         pm.run_scheduled(datetime(2026, 12, 1, 20, 30, tzinfo=TZ), dry_run=False)
-        pm.run_scheduled(datetime(2026, 12, 2, 13, 0, tzinfo=TZ), dry_run=False)
+        self.post.assert_not_called()
+        self.slack.assert_not_called()
+
+    def test_missed_post_day_carries_over_to_next_morning(self):
+        pm.run_scheduled(datetime(2026, 12, 1, 22, 19, tzinfo=TZ), dry_run=False)
+        pm.run_scheduled(datetime(2026, 12, 2, 0, 29, tzinfo=TZ), dry_run=False)
+        self.post.assert_not_called()
+        pm.run_scheduled(datetime(2026, 12, 2, 9, 5, tzinfo=TZ), dry_run=False)
+        self.assertEqual(self.post.call_count, 1)
+        self.assertTrue(pm.is_posted(self.DEC))
+
+    def test_catch_up_on_last_day_before_cutoff(self):
+        pm.run_scheduled(datetime(2026, 12, 4, 19, 30, tzinfo=TZ), dry_run=False)
+        self.assertEqual(self.post.call_count, 1)
+
+    def test_past_last_catch_up_day_sends_missed_once(self):
+        pm.run_scheduled(datetime(2026, 12, 4, 20, 30, tzinfo=TZ), dry_run=False)
+        pm.run_scheduled(datetime(2026, 12, 5, 13, 0, tzinfo=TZ), dry_run=False)
         self.post.assert_not_called()
         self.assertEqual(self.slack.call_count, 1)
         self.assertIn("did not go out", self.slack.call_args[0][0])
+
+    def test_catch_up_never_reaches_next_month(self):
+        for month in range(1, 13):
+            ym = (2027, month)
+            self.assertEqual(pm.catch_up_deadline(ym).month, month, month)
 
     def test_heads_up_sent_once_three_days_before(self):
         pm.run_scheduled(datetime(2026, 11, 27, 14, 0, tzinfo=TZ), dry_run=False)

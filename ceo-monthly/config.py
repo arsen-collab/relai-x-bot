@@ -31,9 +31,17 @@ POST_WEEK = 1
 POST_HOUR = 13
 POST_MINUTE = 58
 
-# Past this local hour on the post day nothing posts, and you get a Slack
-# message instead. Same cutoff as the other bots.
+# Nothing posts at or after this local hour. Same cutoff as the other bots.
 HARD_CUTOFF_HOUR = 20
+
+# Carry-over, added 3 Dec 2026. GitHub starts scheduled runs 10 to 22 hours
+# late, so a post day can pass with no run before the cutoff. A missed post
+# then goes out on the next run between CATCH_UP_START_HOUR and the cutoff,
+# for up to CATCH_UP_DAYS days after the post day. Only after that do you
+# get the Slack "did not go out" message. The first Tuesday is the 7th at the
+# latest, so the window never runs into the next month.
+CATCH_UP_DAYS = 3
+CATCH_UP_START_HOUR = 9
 
 # How many days before the post date the Slack heads-up goes out.
 HEADS_UP_DAYS = 3
