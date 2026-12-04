@@ -10,3 +10,4 @@
 2026-11-26  Get your Bitcoin off exchanges.\n\nThis is not a drill.
 2026-11-30  Price update: 1 BTC is still 1 BTC.\n\nThat's the only chart that matters.
 2026-12-02  Self-custody isn't the risky part.\n\nLetting someone else hold your keys is.
+2026-12-04  Not owning Bitcoin is riskier than owning it\n\nI will die on this hill
