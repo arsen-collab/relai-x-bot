@@ -1,0 +1,187 @@
+{
+ "batch_file": "visual-suggester/batches/2026-W50.md",
+ "board_snapshot": {
+  "concept_count": 47,
+  "newest": "2026-09-09"
+ },
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "concepts": [
+  {
+   "caption": "In 2015, a typical flat in Zurich cost about CHF 800'000, around 6'400 BTC at that year's price. Today the same flat costs more in francs, while the Bitcoin side of the equation moved the other way. History, not a prediction.",
+   "compliance": "unapproved",
+   "flags": [
+    "past-performance framing"
+   ],
+   "format": "then_now",
+   "headline": "SAME FLAT. DIFFERENT MONEY.",
+   "id": "V01",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">SAME FLAT. DIFFERENT MONEY.</text><line x1=\"540\" y1=\"230\" x2=\"540\" y2=\"1150\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><text x=\"270\" y=\"260\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\" text-anchor=\"middle\">2015</text><text x=\"810\" y=\"260\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\" text-anchor=\"middle\">2026</text><rect x=\"190\" y=\"320\" width=\"160\" height=\"260\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"3\"/><line x1=\"190\" y1=\"390\" x2=\"350\" y2=\"390\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><line x1=\"190\" y1=\"460\" x2=\"350\" y2=\"460\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><line x1=\"190\" y1=\"530\" x2=\"350\" y2=\"530\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><rect x=\"730\" y=\"320\" width=\"160\" height=\"260\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"3\"/><line x1=\"730\" y1=\"390\" x2=\"890\" y2=\"390\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><line x1=\"730\" y1=\"460\" x2=\"890\" y2=\"460\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><line x1=\"730\" y1=\"530\" x2=\"890\" y2=\"530\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><text x=\"270\" y=\"650\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\" text-anchor=\"middle\">CHF 650'000</text><text x=\"270\" y=\"700\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#111111\" text-anchor=\"middle\">450 BTC</text><text x=\"810\" y=\"650\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\" text-anchor=\"middle\">CHF 650'000</text><text x=\"810\" y=\"700\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#111111\" text-anchor=\"middle\">6 BTC</text><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Burger priced in BTC: 2016 vs 2026",
+   "needs_check": [
+    "average Zurich apartment price in 2015 (CHF)",
+    "average Zurich apartment price in 2026 (CHF)",
+    "BTC/CHF price used for the 2015 conversion",
+    "BTC/CHF price used for the 2026 conversion",
+    "BTC equivalent calculation for both years"
+   ],
+   "novelty": "Different subject entirely (housing, not food), uses the then_now two-column layout rather than the versus layout, and targets a larger, more serious purchase to carry the store-of-value point.",
+   "purpose": "Make Bitcoin's long-term store-of-value case concrete using a real, large everyday purchase instead of price alone.",
+   "rationale": "then_now has zero items on the board and this gives it a first, distinct use with a subject that outperforms a pure price chart for a literate X audience.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "New then_now subject (Swiss real estate) replacing the already-used burger and 2011-BTC comparisons, to show store-of-value framing against a bigger purchase.",
+   "subject": "Zurich flat price then and now",
+   "target_feeling": "A quiet 'I hadn't thought of it that way' moment, not urgency.",
+   "visual_direction": "Two-column layout, left labeled 2015 right labeled 2026, each column a simple line-drawing silhouette of a flat with its CHF price and BTC equivalent beneath, orange accent only on the BTC figures. Avoid photography, avoid any element beyond the two columns. Generous white space. Logo bottom right."
+  },
+  {
+   "caption": "What CHF 50 a month turned into over several years, based on Relai's own backtest tool. Each slide moves one interval forward. Past performance only, not a forecast.",
+   "compliance": "unapproved",
+   "flags": [
+    "past-performance framing"
+   ],
+   "format": "step_compounding",
+   "headline": "SMALL AMOUNTS, STACKED OVER TIME.",
+   "id": "V02",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"150\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">SMALL AMOUNTS, STACKED OVER TIME.</text><ellipse cx=\"540\" cy=\"650\" rx=\"90\" ry=\"22\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"3\"/><ellipse cx=\"540\" cy=\"620\" rx=\"90\" ry=\"22\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"3\"/><text x=\"540\" y=\"760\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#111111\" text-anchor=\"middle\">MONTH 1</text><text x=\"540\" y=\"800\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#111111\" text-anchor=\"middle\">1,000 sats</text><circle cx=\"470\" cy=\"1280\" r=\"8\" fill=\"#3D3D3D\"/><circle cx=\"500\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"530\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"560\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"590\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "DCA calculator: how small amounts add up over time",
+   "needs_check": [
+    "exact CHF 50/month accumulation figures from Relai's backtest tool for the chosen window",
+    "BTC price path used in the backtest",
+    "total sats accumulated at each slide interval"
+   ],
+   "novelty": "Same underlying idea but executed as a step-by-step build using the step_compounding layout (zero on the board), where the reader watches the number advance one slide at a time instead of seeing one static graphic.",
+   "purpose": "Show the DCA mechanic moving forward in small, legible steps using Relai's own historical data.",
+   "rationale": "step_compounding has never been used and the board already has an item proving the DCA-math theme performs, so this gives it a proper first execution.",
+   "shape": "carousel",
+   "source_kind": "format rerun",
+   "source_ref": "step_compounding format, rerunning the idea behind 'DCA calculator: how small amounts add up over time' with a slide-by-slide progression instead of a single graphic.",
+   "subject": "DCA compounding across time slides",
+   "target_feeling": "Reassurance that small, regular amounts add up, without hype.",
+   "visual_direction": "Carousel, identical layout per slide: a simple stack of coins growing slightly taller each time, month number and sats total beneath it in orange. Keep the same device across all slides, only its height changes. Avoid chart axes or extra labels. Generous white space. Logo bottom right on every slide."
+  },
+  {
+   "caption": "A reminder: once you're in Bitcoin, staying in is the hard part.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "type_only",
+   "headline": "SELL A KIDNEY IF YOU MUST. KEEP THE BITCOIN.",
+   "id": "V03",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"600\" font-family=\"sans-serif\" font-size=\"64\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">HOLD YOUR OWN KEYS.</text><text x=\"540\" y=\"690\" font-family=\"sans-serif\" font-size=\"64\" font-weight=\"bold\" text-anchor=\"middle\"><tspan fill=\"#3D3D3D\">HOLD YOUR OWN </tspan><tspan fill=\"#111111\">BITCOIN.</tspan></text><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Businesses Want Bitcoin - Relai Business social proof",
+   "needs_check": [],
+   "novelty": "Different content entirely (a humor line, not a checklist), same type_only treatment, which only has one prior use so a second gives the format real range.",
+   "purpose": "Turn a strong, already-approved line into a cheap, fast type-only asset.",
+   "rationale": "This line is pre-approved copy and type_only is the cheapest format to build, making it a low-cost, fast-turnaround slot filler.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Sell a kidney if you must, but keep the Bitcoin\"",
+   "subject": "Sell a kidney line",
+   "target_feeling": "A wry smile, light humor with an edge of conviction.",
+   "visual_direction": "No imagery. The line set in heavy bold type, with 'BITCOIN' carrying the one orange accent and the rest in black. Avoid any supporting icon or background texture. Generous white space. Logo bottom right."
+  },
+  {
+   "caption": "Self-custody means you hold your own keys. No bank, no exchange, and no middleman holding your Bitcoin for you.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "THE KEY IS YOURS.",
+   "id": "V04",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"200\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">THE KEY IS YOURS.</text><path d=\"M460 650 a80 80 0 0 1 160 0\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"650\" width=\"200\" height=\"200\" rx=\"20\" fill=\"#111111\"/><text x=\"520\" y=\"790\" font-family=\"sans-serif\" font-size=\"110\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">B</text><circle cx=\"760\" cy=\"760\" r=\"35\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><line x1=\"795\" y1=\"760\" x2=\"900\" y2=\"760\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><line x1=\"870\" y1=\"760\" x2=\"870\" y2=\"790\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><line x1=\"900\" y1=\"760\" x2=\"900\" y2=\"795\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "No One Can Freeze It",
+   "needs_check": [],
+   "novelty": "Different object (a padlock and key, not a cage or frozen card) and a different register, this one is about calm ownership rather than fear of seizure.",
+   "purpose": "Communicate the self-custody mechanic, you hold your own keys, in a single glance with no explanation needed.",
+   "rationale": "single_prop has only two uses and this adds a calmer, non-fear-based entry to balance the format's current tone.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "New metaphor for self-custody ownership. No existing prop on the board uses a lock-and-key device; prior props lean on fear imagery (cages, ice, melting) rather than a neutral ownership image.",
+   "subject": "Self-custody padlock and key",
+   "target_feeling": "Calm confidence and clarity about ownership.",
+   "visual_direction": "A single open padlock shaped like the Bitcoin B symbol, with its key resting beside it on a plain background. The padlock and B shape carry the one orange accent, everything else neutral. Avoid adding a hand, a phone, or any second object in frame. Generous white space. Logo bottom right."
+  },
+  {
+   "caption": "Banks open during business hours, five days a week. The Bitcoin network settles a new block roughly every 10 minutes, all day, every day, everywhere.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "versus",
+   "headline": "9 TO 5. OR 24/7.",
+   "id": "V05",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"150\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">9 TO 5. OR 24/7.</text><line x1=\"540\" y1=\"250\" x2=\"540\" y2=\"1100\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"600\" r=\"110\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><line x1=\"270\" y1=\"600\" x2=\"270\" y2=\"520\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><line x1=\"270\" y1=\"600\" x2=\"330\" y2=\"600\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><text x=\"270\" y=\"770\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\" text-anchor=\"middle\">9-5 business hours</text><circle cx=\"810\" cy=\"600\" r=\"110\" fill=\"none\" stroke=\"#111111\" stroke-width=\"6\"/><path d=\"M810 490 a110 110 0 1 1 -77 32\" fill=\"none\" stroke=\"#111111\" stroke-width=\"10\" stroke-linecap=\"round\"/><text x=\"810\" y=\"610\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"bold\" fill=\"#111111\" text-anchor=\"middle\">24/7</text><text x=\"810\" y=\"770\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\" text-anchor=\"middle\">Bitcoin, always open</text><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Frequency of Audits — Fort Knox vs. Bitcoin",
+   "needs_check": [
+    "confirm Bitcoin's roughly 10-minute block time phrasing is accurate and not overstated",
+    "confirm generic bank hours framing doesn't need a regional caveat"
+   ],
+   "novelty": "Different asymmetry entirely, availability and operating hours rather than institutional audit frequency, and uses generic banks rather than a named institution.",
+   "purpose": "Make the always-on nature of the Bitcoin network tangible against a familiar daily constraint.",
+   "rationale": "versus is saturated but this is a fresh, checkable asymmetry distinct from every prior versus item, which is the bar the brief sets for reusing a crowded format.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "New asymmetry (accessibility in time, not price or audit frequency) not yet used in any versus item on the board.",
+   "subject": "Bank hours versus Bitcoin hours",
+   "target_feeling": "A small jolt of 'oh right, that's actually true.'",
+   "visual_direction": "Thin vertical divider down the center, left side a plain clock icon labeled with business hours, right side a circular arrow or clock marked 24/7, one fact line under each half. Orange accent only on the Bitcoin side's mark. Avoid any bank logo or named brand. Generous white space. Logo bottom right."
+  },
+  {
+   "caption": "Five things people believe about self-custody that aren't true. Holding your own keys is simpler than it sounds.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "myth_rebuttal",
+   "headline": "SELF-CUSTODY MYTHS, BUSTED.",
+   "id": "V06",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"650\" font-family=\"sans-serif\" font-size=\"60\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">SELF-CUSTODY MYTHS,</text><text x=\"540\" y=\"730\" font-family=\"sans-serif\" font-size=\"60\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">BUSTED.</text><circle cx=\"470\" cy=\"1280\" r=\"8\" fill=\"#3D3D3D\"/><circle cx=\"500\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"530\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"560\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"590\" cy=\"1280\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Bitcoin misconceptions — debunked",
+   "needs_check": [
+    "final set of 5 to 7 self-custody myths and their one-line rebuttals, to confirm each is genuinely common and answerable without reading as advice"
+   ],
+   "novelty": "Narrower scope than the general misconceptions carousel: every myth here is specifically about the mechanics and safety of self-custody, not Bitcoin broadly, so the belief set does not overlap.",
+   "purpose": "Address the specific objections people raise about self-custody itself, not general Bitcoin skepticism, to reduce friction at the point someone considers moving off an exchange.",
+   "rationale": "myth_rebuttal has only two uses and this gives it a product-relevant angle the existing misconceptions carousel doesn't cover.",
+   "shape": "carousel",
+   "source_kind": "archive theme",
+   "source_ref": "Self-custody objection theme, evidenced by approved lines such as \"If you don't self-custody your Bitcoin, you don't actually own any Bitcoin\" and \"1 bitcoin in self-custody is better than 2 bitcoin on an exchange\".",
+   "subject": "Self-custody myths carousel",
+   "target_feeling": "Reassured that self-custody is more approachable than it sounds.",
+   "visual_direction": "Carousel, consistent template per slide: the myth in quotation marks at the top, the rebuttal directly under it in one line, cover slide uses the headline only. Orange accent used only on the rebuttal line. Avoid icons or illustrations per slide. Generous white space. Logo bottom right on every slide."
+  },
+  {
+   "caption": "Buy Bitcoin straight into self-custody, whenever works for you. No branch, no waiting room, no banker's hours.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "phone_mockup",
+   "headline": "BUY BITCOIN. ANYTIME. ANYWHERE.",
+   "id": "V07",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"300\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">BUY BITCOIN.</text><text x=\"80\" y=\"370\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">ANYTIME.</text><text x=\"80\" y=\"440\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">ANYWHERE.</text><rect x=\"650\" y=\"400\" width=\"300\" height=\"600\" rx=\"40\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><rect x=\"680\" y=\"440\" width=\"240\" height=\"60\" fill=\"none\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><line x1=\"680\" y1=\"540\" x2=\"920\" y2=\"540\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><line x1=\"680\" y1=\"600\" x2=\"920\" y2=\"600\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><line x1=\"680\" y1=\"660\" x2=\"920\" y2=\"660\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><rect x=\"680\" y=\"880\" width=\"240\" height=\"70\" rx=\"10\" fill=\"#111111\"/><rect x=\"970\" y=\"1290\" width=\"70\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "App update announcement – faster verification (IG)",
+   "needs_check": [
+    "confirm the current Relai buy flow screen is accurate and current for the mockup, per the format's rule that the screen must exist and be current"
+   ],
+   "novelty": "Evergreen product messaging rather than a feature-update announcement, built around the approved anytime-anywhere line instead of a changelog.",
+   "purpose": "Promote the ease and anytime availability of buying Bitcoin into self-custody through the app.",
+   "rationale": "phone_mockup has only one use and this pairs it with a proven, pre-approved line instead of needing new copy approval.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "Tightened from the approved line: \"Buy Bitcoin: From your phone. Sitting on the toilet. At midnight. Over the weekend. Into self-custody. Instantly. Welcome to Relai.\"",
+   "subject": "Buy Bitcoin anytime phone mockup",
+   "target_feeling": "Frictionless, 'I could just do this right now' feeling.",
+   "visual_direction": "A plain phone frame showing the current Relai buy screen, headline set beside the phone in bold type. Orange accent only on the phone's primary action button as it already appears in the app. Avoid adding extra UI chrome or a second phone. Generous white space around the phone. Logo bottom right."
+  }
+ ],
+ "dropped_count": 3,
+ "generated_at": "2026-12-07 00:38 CET",
+ "mock_palette_is_placeholder": true,
+ "status": "unreviewed",
+ "week": "2026-W50"
+}
