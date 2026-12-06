@@ -1,0 +1,300 @@
+{
+ "batch_file": "weekly-suggester/batches/2026-W50.md",
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "dropped_count": 0,
+ "generated_at": "2026-12-07 00:28 CET",
+ "ranking_basis": "likes + (2 * reposts), 18 month half-life decay, weak proxy, no impression data",
+ "status": "unreviewed",
+ "suggestions": [
+  {
+   "brief": {
+    "caption": "Opportunity cost, barber edition. Every purchase is a choice between spending now and stacking sats later. No judgment, just math.",
+    "headline": "Every haircut is sats you didn't stack.",
+    "purpose": "Turn the opportunity-cost joke into a shareable image that makes the DCA mindset land with a laugh.",
+    "suggestion_id": "S01",
+    "target_feeling": "Amused, then a little called out.",
+    "visual_direction": "Simple two-line receipt device: top line 'Haircut' with a placeholder price, bottom line 'Sats not stacked' in Relai orange. No real numbers on the image, just the two labels. Generous white space around the receipt. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S01",
+   "rationale": "Original barber line was one of the highest-performing posts in the archive, a light way to frame opportunity cost.",
+   "source_id": "1521541596856025088",
+   "text": "Every haircut is sats you didn't stack.\nOpportunity cost, barber edition.",
+   "theme": "opportunity cost humor",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Inflation was called transitory. It turned into a multi-year story. Zoom out and short-term labels stop mattering as much as the long-term pattern.",
+    "headline": "Transitory turned into years.",
+    "purpose": "Reinforce the zoom-out mindset using a known historical inflation narrative.",
+    "suggestion_id": "S02",
+    "target_feeling": "Grounded, long-view calm.",
+    "visual_direction": "Single simple line chart silhouette trending upward over a multi-year span, no axis labels or real data points, rendered in Relai orange against white. One flat caption line below the chart: 'Zoom out.' Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S02",
+   "rationale": "The original 'inflation was not transitory' line ranked high and fits the zoom-out conviction frame without any forward claim.",
+   "source_id": "1585699852079353858",
+   "text": "Transitory inflation turned into a multi-year story.\nZoom out.",
+   "theme": "inflation history",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "First it was wen lightning. Now it's wen something else. The question changes. The excitement never does.",
+    "headline": "Wen ___?",
+    "purpose": "Capture the recurring community meme of asking 'wen X' to build in-group humor and engagement.",
+    "suggestion_id": "S03",
+    "target_feeling": "In on the joke, nostalgic amusement.",
+    "visual_direction": "Type treatment only: 'wen lightning' shown struck through above, 'wen ___' large below in Relai orange as the live line. No icons, no illustration. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S03",
+   "rationale": "This recurring meme format performed well and carries no price or advice content to rework.",
+   "source_id": "1715780609963118861",
+   "text": "First it was \"wen lightning.\"\nNow it's \"wen ___.\"\nThe question changes. The excitement doesn't.",
+   "theme": "community anticipation meme",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Always a good day for something big in Bitcoin. Mark the date.",
+    "headline": "The 21st.",
+    "purpose": "Lean into the community's 21st-of-the-month tradition to build a recognizable recurring post format.",
+    "suggestion_id": "S04",
+    "target_feeling": "Anticipation, ritual, part of something.",
+    "visual_direction": "Large numeral '21' as the sole type treatment, centered, in Relai orange. No calendar grid, no icons. Maximum white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S04",
+   "rationale": "Kept the playful 21-themed teaser that drew strong engagement, without implying a specific unverified announcement.",
+   "source_id": "1715643583984968030",
+   "text": "The 21st.\nAlways a good day for something big in Bitcoin.",
+   "theme": "21st day tradition",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin is king. Relai is just the simple way to hold it.",
+    "headline": "Bitcoin is king.\nRelai, it's that simple.",
+    "purpose": "A brand-forward tagline post pairing a Bitcoin maxim with Relai's simplicity promise.",
+    "suggestion_id": "S05",
+    "target_feeling": "Confident, light, memorable.",
+    "visual_direction": "Single physical prop: a chess king piece photographed on plain white, cast shadow only. No board, no other pieces. Relai orange used only in the logo and a thin accent line under the headline. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S05",
+   "rationale": "The original pun on 'really' performed well and still works cleanly with the brand name at the end.",
+   "source_id": "1654542473254023168",
+   "text": "Bitcoin is king.\nRelai, it's that simple.",
+   "theme": "brand tagline pun",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Explain Bitcoin using only movie titles. Go. Drop your best one below.",
+    "headline": "Explain Bitcoin.\nOnly movie titles.",
+    "purpose": "Drive a lightweight engagement game in the replies around explaining Bitcoin with movie titles.",
+    "suggestion_id": "S06",
+    "target_feeling": "Playful, inviting participation.",
+    "visual_direction": "Single prop: a clapperboard photographed plain on white, no illustration. Headline set above or beside it. Relai orange used only on the clapperboard's accent stripe. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S06",
+   "rationale": "This open-ended prompt was a strong engagement driver and needs no changes beyond tightened wording.",
+   "source_id": "1612468109897601026",
+   "text": "Explain Bitcoin using only movie titles.\nGo.",
+   "theme": "community engagement game",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Plenty of things can be censored, blocked, or frozen. Bitcoin is built to resist that by design.",
+    "headline": "Built to resist censorship.",
+    "purpose": "Make the censorship-resistance property of Bitcoin concrete and visual without naming any political target.",
+    "suggestion_id": "S07",
+    "target_feeling": "Reassured, quietly confident.",
+    "visual_direction": "Comparison device: a row of three grayed-out, stamped-over 'CENSORED' boxes, then one clear uncrossed box holding the Bitcoin symbol in Relai orange. No other logos or brand references in the grayed boxes, keep them abstract gray rectangles. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "censorship-resistance claim"
+   ],
+   "id": "S07",
+   "rationale": "Softened the absolute 'untouchable' claim from a well-performing post into an educational, defensible statement.",
+   "source_id": "1644404421097578496",
+   "text": "Plenty of things can be censored.\nBitcoin is built to resist it.",
+   "theme": "censorship resistance",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Is this what capitulation feels like? Asking for a friend.",
+    "headline": "Just paid for a blue checkmark.",
+    "purpose": "Self-deprecating humor post about spending money on a status symbol instead of Bitcoin.",
+    "suggestion_id": "S08",
+    "target_feeling": "Wry, relatable laugh.",
+    "visual_direction": "Single prop: a blue checkmark icon rendered plain on white, small and slightly off-center, with a faint orange sats symbol ghosted in the corner as the only accent. No other icons or illustration. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S08",
+   "rationale": "This joke format landed well originally and carries no compliance content to rework.",
+   "source_id": "1638197019226275841",
+   "text": "Just paid for a blue checkmark.\nIs this what capitulation feels like?",
+   "theme": "self-deprecating humor",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "The mechanic is simple: you send fiat, we send sats, and you hold the keys in your own self-custodial wallet.",
+    "headline": "Send fiat. Get sats.\nHold the keys.",
+    "purpose": "Explain the core product mechanic plainly: fiat in, sats out, self-custody always.",
+    "suggestion_id": "S09",
+    "target_feeling": "Clear, trustworthy, no-nonsense.",
+    "visual_direction": "Three-step flow device: 'Fiat' then an arrow, 'Sats' then an arrow, 'Your wallet', each as plain text in a horizontal line. Arrows in Relai orange, text in black. No icons beyond the arrows. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S09",
+   "rationale": "The 'simple app' line performed well and now folds in the self-custody point the skill requires.",
+   "source_id": "1662147837168357377",
+   "text": "Simple mechanic: you send fiat, we send sats.\nYou hold the keys.",
+   "theme": "product simplicity",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "In 2140, the last Bitcoin gets mined. What do we call miners after that? Genuinely curious what you'd name it.",
+    "headline": "2140.\nThe last Bitcoin is mined.",
+    "purpose": "Spark light speculative conversation about Bitcoin's far future terminology once mining rewards end.",
+    "suggestion_id": "S10",
+    "target_feeling": "Curious, slightly playful about a distant future.",
+    "visual_direction": "Large numeral '2140' as the sole type treatment, centered, in Relai orange, with a thin horizontal rule beneath it. No icons, no charts. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S10",
+   "rationale": "This open question drew solid engagement and needs no compliance changes, just tightened phrasing.",
+   "source_id": "1644032470281773057",
+   "text": "In 2140, the last Bitcoin gets mined.\nWhat do we call miners after that?",
+   "theme": "future terminology question",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Be honest. No judgment, just curious where everyone lands.",
+    "headline": "How often do you check the price?",
+    "purpose": "Prompt honest self-reflection and engagement around price-checking habits.",
+    "suggestion_id": "S11",
+    "target_feeling": "Caught out, a little self-aware laugh.",
+    "visual_direction": ""
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S11",
+   "rationale": "Simple engagement question from the archive that performed decently, kept as-is in spirit.",
+   "source_id": "1801277598338867591",
+   "text": "How often do you check the Bitcoin price?\nBe honest.",
+   "theme": "price-checking habits",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Central banks create the mess, then print more to fix it. Zoom out and the pattern repeats.",
+    "headline": "Create the mess.\nPrint more to fix it.",
+    "purpose": "Illustrate the recurring monetary policy cycle that underpins the Bitcoin thesis, without predicting prices.",
+    "suggestion_id": "S12",
+    "target_feeling": "Skeptical clarity, long-view perspective.",
+    "visual_direction": "Single looping arrow device forming a closed circle, with two labels placed on the loop: 'Problem' and 'More printing'. Loop rendered in Relai orange, labels in black. No other icons. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "price causation risk"
+   ],
+   "id": "S12",
+   "rationale": "Kept the macro critique that resonated in the original but dropped the direct price-effect claim to stay inside MiCA limits.",
+   "source_id": "1959638580059374036",
+   "text": "Central banks create the mess.\nThen print more to fix it.\nZoom out and the pattern repeats.",
+   "theme": "monetary policy cycle",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "No further instructions. You know what to do, or not.",
+    "headline": "Like this if you're tired of posts asking you to like things.",
+    "purpose": "A meta, self-aware joke post designed to earn engagement by poking fun at engagement bait itself.",
+    "suggestion_id": "S13",
+    "target_feeling": "Amused, in on the joke.",
+    "visual_direction": "Type treatment only, the headline set large and centered, no icons or props. A single thumbs-up icon crossed out faintly in Relai orange as the only visual element. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S13",
+   "rationale": "This self-aware meta joke got solid engagement and needed only a wording refresh.",
+   "source_id": "1951630814518895075",
+   "text": "Like this if you're tired of posts asking you to like things.",
+   "theme": "meta engagement bait",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Some apps give you thousands of options to chase. We give you one: Bitcoin.",
+    "headline": "Thousands to chase.\nOne to hold.",
+    "purpose": "Reinforce Relai's Bitcoin-only positioning against the broader multi-asset app category.",
+    "suggestion_id": "S14",
+    "target_feeling": "Focused, deliberate, reassured by simplicity.",
+    "visual_direction": "Comparison device: a cluttered grid of many small gray circles on the left, a single large Relai orange circle on the right. No labels inside the circles, no icons. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "other cryptocurrencies reference"
+   ],
+   "id": "S14",
+   "rationale": "Reworded the contrast line to keep the Bitcoin-only positioning that resonated without naming or disparaging specific other assets.",
+   "source_id": "1932396072166650279",
+   "text": "Some apps give you thousands of tokens to chase.\nWe give you one: Bitcoin.",
+   "theme": "bitcoin only focus",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Every round of money printing makes the case for Bitcoin a little louder. No prediction, just a pattern worth watching.",
+    "headline": "Money printing.\nBitcoin's case gets louder.",
+    "purpose": "Connect monetary debasement awareness to the long-term Bitcoin conviction case.",
+    "suggestion_id": "S15",
+    "target_feeling": "Measured conviction, not urgency.",
+    "visual_direction": "Single dial or volume-knob prop graphic turned up, rendered simply with a pointer moving toward 'louder'. Dial accent in Relai orange, rest in black and white line art. No illustration beyond the dial. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "monetary policy causal claim"
+   ],
+   "id": "S15",
+   "rationale": "Kept the 'printing as free marketing' idea from a post with decent repost activity, framed as awareness rather than a price signal.",
+   "source_id": "1978122001492410848",
+   "text": "Every round of money printing makes the case for Bitcoin a little louder.",
+   "theme": "monetary debasement awareness",
+   "type": "rewrite"
+  }
+ ],
+ "week": "2026-W50"
+}
