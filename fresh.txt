@@ -19,7 +19,6 @@
 #
 # Empty is the normal state. When this file has no tweets the bot exits
 # before any API call, so it costs nothing.
-What's the biggest scam in human history (besides fiat money)?
 Bitcoin has no leaders.\n\nAnd that's the whole point.
 How fiat money moves:\n📱 ---- 🏦 ----> 📱\n\nHow Bitcoin moves:\n📱 ----------> 📱\n\nSelf-custody skips the middleman.
 Assets you can buy on Relai:\n\n1. Bitcoin\n\nThat's the list
