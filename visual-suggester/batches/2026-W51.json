@@ -1,0 +1,213 @@
+{
+ "batch_file": "visual-suggester/batches/2026-W51.md",
+ "board_snapshot": {
+  "concept_count": 47,
+  "newest": "2026-09-09"
+ },
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "concepts": [
+  {
+   "caption": "Smaller numbers are easier to think in. One sat is one hundred millionth of a Bitcoin, built into the protocol itself. That is why sats are becoming the everyday unit.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "type_only",
+   "headline": "SATS ARE THE STANDARD.",
+   "id": "V01",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"560\" font-family=\"sans-serif\" font-size=\"170\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">SATS</text><rect x=\"420\" y=\"585\" width=\"240\" height=\"14\" fill=\"#111111\"/><text x=\"540\" y=\"680\" font-family=\"sans-serif\" font-size=\"56\" fill=\"#3D3D3D\" text-anchor=\"middle\">ARE THE STANDARD.</text><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Businesses Want Bitcoin checklist",
+   "needs_check": [],
+   "novelty": "Single bold statement with no list or checklist structure, and an entirely different subject: the sat as a unit, not a business case for Bitcoin.",
+   "purpose": "Reinforce sats as the practical, everyday unit for thinking about Bitcoin amounts.",
+   "rationale": "Cheap to build, compliant, and fills a type_only slot that has only one entry on the board despite being the easiest format for Paula to turn around.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Sats are the standard. End of conversation.\" (tightened to fit the headline, meaning unchanged)",
+   "subject": "sats as the standard unit",
+   "target_feeling": "Confident, matter-of-fact clarity.",
+   "visual_direction": "Pure typography, no imagery. The word SATS set large in Relai orange, the rest of the line in black beneath it, generous white space around the type block. Logo bottom right. No icons, no chart, no photo."
+  },
+  {
+   "caption": "Gold priced in Bitcoin, ten years apart. Figures to be pulled from verified market data for 2016 and 2026. Historical only, not a forecast or a buy signal.",
+   "compliance": "unapproved",
+   "flags": [
+    "forward-looking price risk: caption and headline must stay strictly historical, no implied future trend"
+   ],
+   "format": "then_now",
+   "headline": "1g GOLD IN SATS: 2016 VS 2026",
+   "id": "V02",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">1g GOLD IN SATS: 2016 VS 2026</text><line x1=\"540\" y1=\"260\" x2=\"540\" y2=\"1120\" stroke=\"#3D3D3D\" stroke-width=\"2\"/><text x=\"300\" y=\"320\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#3D3D3D\" text-anchor=\"middle\">2016</text><path d=\"M210 420 L390 420 L370 560 L230 560 Z\" fill=\"none\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><text x=\"300\" y=\"650\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#111111\" text-anchor=\"middle\">0,000,000 SATS</text><text x=\"780\" y=\"320\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#3D3D3D\" text-anchor=\"middle\">2026</text><path d=\"M690 420 L870 420 L850 560 L710 560 Z\" fill=\"none\" stroke=\"#BFBFBF\" stroke-width=\"3\"/><text x=\"780\" y=\"650\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#111111\" text-anchor=\"middle\">0,000,000 SATS</text><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Burger priced in BTC: 2016 vs 2026",
+   "needs_check": [
+    "Gold price in USD or CHF, 2016",
+    "Bitcoin price in USD or CHF, 2016",
+    "Gold price in USD or CHF, 2026",
+    "Bitcoin price in USD or CHF, 2026",
+    "Exact sat equivalents and a nameable source to cite in the caption"
+   ],
+   "novelty": "Different subject and benchmark (gold, a store-of-value asset) instead of a consumer good, same two-column then-now mechanic but a new data story.",
+   "purpose": "Show how the same unit of a neutral, widely understood store of value costs fewer sats over time, using gold as a benchmark Bitcoin itself is often compared to.",
+   "rationale": "then_now is an empty format slot on the board, and this gives it a clean, strictly historical execution with no forward-looking risk.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "No existing line covers a gold-in-Bitcoin comparison; proposed to fill the then_now format, which currently has zero items on the board despite two shipped examples in the catalog.",
+   "subject": "gold priced in Bitcoin sats",
+   "target_feeling": "Quiet, factual interest rather than hype.",
+   "visual_direction": "Two columns separated by a thin vertical divider. One simple line-drawn gold bar icon per side, identical in size. Year label above each, sat figure below each in Relai orange. White background, logo bottom right. No chart, no second icon."
+  },
+  {
+   "caption": "The same CHF 20 a week, shown at four points over the past year using Relai's backtest tool. This shows how the mechanic works, not a promise of future returns.",
+   "compliance": "unapproved",
+   "flags": [
+    "marketing numbers must come from Relai's own backtest tool, not approximated",
+    "savings terminology: must describe a recurring DCA purchase behavior only, never a Relai product, account or deposit"
+   ],
+   "format": "step_compounding",
+   "headline": "CHF 20 A WEEK, FOUR POINTS IN TIME",
+   "id": "V03",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">CHF 20 A WEEK, FOUR POINTS IN TIME</text><text x=\"540\" y=\"400\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#3D3D3D\" text-anchor=\"middle\">WEEK 1</text><rect x=\"480\" y=\"440\" width=\"120\" height=\"60\" rx=\"10\" fill=\"#111111\"/><text x=\"540\" y=\"620\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#3D3D3D\" text-anchor=\"middle\">0,000 SATS</text><circle cx=\"500\" cy=\"1240\" r=\"10\" fill=\"#3D3D3D\"/><circle cx=\"540\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "3% inflation — what it actually costs you (carousel)",
+   "needs_check": [
+    "Exact sats accumulated at each of the four intervals, pulled from Relai's own backtest tool, not approximated",
+    "CHF amount per week to use as the example",
+    "Date range used for the backtest"
+   ],
+   "novelty": "That item is a two-line chart about inflation's cost. This is a step-by-step calculation of the same recurring Bitcoin purchase advancing in time, a different device and a different message.",
+   "purpose": "Demonstrate the recurring-purchase mechanic concretely, letting the reader watch the same calculation advance rather than describing it.",
+   "rationale": "Fills a completely unused format slot with a strong, concrete teaching device that is backward-looking and low compliance risk if the figures are sourced correctly.",
+   "shape": "carousel",
+   "source_kind": "net new",
+   "source_ref": "New use of the step_compounding format, which has zero entries on the board; built to literally show the mechanic per the copywriting principle \"show the mechanic, not the outcome.\"",
+   "subject": "weekly Bitcoin DCA compounding steps",
+   "target_feeling": "Satisfying, methodical, \"I can see how this adds up.\"",
+   "visual_direction": "Carousel, same layout every slide: a simple growing stack of plain coin shapes, one more segment per slide, the newest segment in Relai orange. Date label top, sats total directly under the shape, since the progressing figure is the device itself. White background, logo bottom right each slide."
+  },
+  {
+   "caption": "One Bitcoin breaks down into 100,000,000 sats. Thinking in sats makes it easier to picture buying a small amount. Just the math, no forecast.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "big_number",
+   "headline": "1 BTC = 100,000,000 SATS",
+   "id": "V04",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"620\" font-family=\"sans-serif\" font-size=\"140\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">100,000,000</text><rect x=\"400\" y=\"650\" width=\"280\" height=\"12\" fill=\"#111111\"/><text x=\"540\" y=\"740\" font-family=\"sans-serif\" font-size=\"60\" fill=\"#3D3D3D\" text-anchor=\"middle\">= 1 BTC</text><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Instagram post: Relai users are buying (bear market conviction)",
+   "needs_check": [],
+   "novelty": "A fixed protocol fact rather than a market-conviction claim, carries no bear-market framing and needs no behavioral data.",
+   "purpose": "Reinforce the sat-to-Bitcoin conversion as a simple, memorable fact for people new to thinking in sats.",
+   "rationale": "Cheap, fully compliant since the number is a protocol constant, and gives the only existing big_number item a genuinely different companion angle.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Market update: 1 BTC = 100,000,000 sats\" (tightened for the headline, meaning unchanged)",
+   "subject": "1 Bitcoin equals 100 million sats",
+   "target_feeling": "Clarity, \"oh, that's simple.\"",
+   "visual_direction": "The figure 100,000,000 set at display size in Relai orange, with \"= 1 BTC\" in smaller black type directly beneath it. Nothing else in the frame, generous white space, logo bottom right."
+  },
+  {
+   "caption": "Buying into self-custody is the easy part. Withdrawing from the app to your own wallet takes just a few taps.",
+   "compliance": "unapproved",
+   "flags": [
+    "trademark check: ensure no Apple Face ID or Touch ID wording appears on screen or in caption, use \"face or fingerprint login\" if biometric login is visible"
+   ],
+   "format": "phone_mockup",
+   "headline": "WITHDRAW TO YOUR SELF-CUSTODIAL WALLET",
+   "id": "V05",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"54\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">WITHDRAW TO YOUR</text><text x=\"540\" y=\"210\" font-family=\"sans-serif\" font-size=\"54\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">SELF-CUSTODIAL WALLET</text><rect x=\"390\" y=\"320\" width=\"300\" height=\"600\" rx=\"40\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"4\"/><rect x=\"415\" y=\"360\" width=\"250\" height=\"520\" fill=\"#BFBFBF\"/><rect x=\"440\" y=\"400\" width=\"200\" height=\"20\" fill=\"#3D3D3D\"/><rect x=\"440\" y=\"440\" width=\"200\" height=\"20\" fill=\"#3D3D3D\"/><rect x=\"440\" y=\"480\" width=\"200\" height=\"20\" fill=\"#3D3D3D\"/><rect x=\"460\" y=\"800\" width=\"160\" height=\"50\" rx=\"10\" fill=\"#111111\"/><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Self-custody made simple: how Relai protects your Bitcoin",
+   "needs_check": [
+    "Confirm the withdrawal/self-custody screen shown is the current, shipped design before this asset is built"
+   ],
+   "novelty": "That item has no defined format and reads as broad education. This is a literal phone_mockup of the actual withdrawal screen, a concrete product-proof execution rather than a general message.",
+   "purpose": "Show, rather than describe, how straightforward it is to move Bitcoin out of the app and into self-custody.",
+   "rationale": "phone_mockup has only one entry on the board, and a real screen builds more trust than another metaphor or line of copy.",
+   "shape": "single image",
+   "source_kind": "archive theme",
+   "source_ref": "Self-custody ownership theme, evidenced by \"Self-custody made simple: how Relai protects your Bitcoin\" and \"No One Can Freeze It\" already on the board.",
+   "subject": "self-custody withdrawal screen walkthrough",
+   "target_feeling": "Reassured, capable, \"I can do this myself.\"",
+   "visual_direction": "One current Relai app screen, the self-custody withdrawal confirmation view, in a plain phone frame centered in the image. Headline above the phone, one word in Relai orange, rest in black. White background, logo bottom right. No other screens or devices."
+  },
+  {
+   "caption": "Five things people say about Bitcoin's price swings, and the plain answer to each. Written for people who already think in the long term.",
+   "compliance": "unapproved",
+   "flags": [
+    "price-drop-as-buying-opportunity risk: every rebuttal line must be checked against the DCA/zoom-out safe framing, never \"buy the dip\" language"
+   ],
+   "format": "myth_rebuttal",
+   "headline": "5 THINGS PEOPLE GET WRONG ABOUT VOLATILITY",
+   "id": "V06",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"50\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">5 THINGS PEOPLE GET WRONG</text><text x=\"540\" y=\"210\" font-family=\"sans-serif\" font-size=\"50\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">ABOUT VOLATILITY</text><text x=\"540\" y=\"420\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#3D3D3D\" text-anchor=\"middle\">\"Bitcoin is too volatile to use.\"</text><text x=\"540\" y=\"500\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#111111\" text-anchor=\"middle\">Volatility is normal for new money.</text><circle cx=\"460\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Bitcoin misconceptions — debunked",
+   "needs_check": [
+    "Final list of five volatility beliefs needs a compliance pass to confirm each rebuttal avoids forward-looking or buy-the-dip framing"
+   ],
+   "novelty": "Narrower, single-theme focus on price volatility specifically, rather than general misconceptions, with each rebuttal built around the zoom-out/DCA-mechanic framing instead of broad myth correction.",
+   "purpose": "Address the most common objections to Bitcoin's volatility in one scrollable piece, reinforcing a zoom-out, long-term framing.",
+   "rationale": "Proven, cheap-to-build format, applied to a theme (volatility objections) this format hasn't covered yet.",
+   "shape": "carousel",
+   "source_kind": "format rerun",
+   "source_ref": "myth_rebuttal format, re-run with a volatility-focused set of beliefs, following \"5 Bitcoin misconceptions — debunked\" and \"5 rules every Bitcoin investor should follow.\"",
+   "subject": "five Bitcoin volatility myths rebutted",
+   "target_feeling": "Reassured, \"that actually makes sense.\"",
+   "visual_direction": "Carousel, consistent template throughout: the belief in quotes at the top of each slide, the one-line answer directly under it in Relai orange, everything else in black on white. No imagery. Logo bottom right on every slide."
+  },
+  {
+   "caption": "If you don't hold the key, you don't hold the Bitcoin. Self-custody shown in one object.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "YOUR BITCOIN. YOUR KEY.",
+   "id": "V07",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">YOUR BITCOIN. YOUR KEY.</text><ellipse cx=\"540\" cy=\"900\" rx=\"220\" ry=\"30\" fill=\"#BFBFBF\"/><circle cx=\"420\" cy=\"700\" r=\"70\" fill=\"none\" stroke=\"#111111\" stroke-width=\"10\"/><rect x=\"480\" y=\"690\" width=\"260\" height=\"20\" fill=\"#3D3D3D\"/><rect x=\"700\" y=\"690\" width=\"20\" height=\"40\" fill=\"#3D3D3D\"/><rect x=\"730\" y=\"690\" width=\"20\" height=\"60\" fill=\"#3D3D3D\"/><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "No One Can Freeze It",
+   "needs_check": [],
+   "novelty": "Different object and angle: a bare key standing for access and ownership, not the frozen-asset or melting-savings imagery already used for the self-custody theme.",
+   "purpose": "Land the self-custody message instantly through a single, wordless metaphor.",
+   "rationale": "Cheap for Paula to build, and this metaphor hasn't been used yet despite the underlying line being core to Relai's message.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"If you don't self-custody your Bitcoin, you don't actually own any Bitcoin\" (tightened to headline, meaning unchanged)",
+   "subject": "a single key metaphor",
+   "target_feeling": "Calm clarity, \"that's obviously true.\"",
+   "visual_direction": "One physical key resting alone on a plain white surface, soft shadow, nothing else in frame. The key's bow accented in Relai orange, rest of the key in neutral metal tone. Logo bottom right. No lock, no hands, no other props in the scene."
+  },
+  {
+   "caption": "Real reviews from real Relai users, quoted exactly as published on their original source. Nothing added, nothing paraphrased.",
+   "compliance": "unapproved",
+   "flags": [
+    "no invented testimonials: every quote must be sourced and verifiable before this is built"
+   ],
+   "format": "testimonial",
+   "headline": "IN THEIR OWN WORDS",
+   "id": "V08",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">IN THEIR OWN WORDS</text><text x=\"540\" y=\"400\" font-family=\"sans-serif\" font-size=\"140\" fill=\"#111111\" text-anchor=\"middle\">\"</text><text x=\"540\" y=\"560\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#3D3D3D\" text-anchor=\"middle\">Quote placeholder</text><text x=\"540\" y=\"640\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\" text-anchor=\"middle\">Name, Country</text><circle cx=\"460\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1240\" r=\"10\" fill=\"#BFBFBF\"/><rect x=\"950\" y=\"1270\" width=\"80\" height=\"30\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Review of the week — Carousel (EN)",
+   "needs_check": [
+    "Exact review text and source URL for each review used, pulled from Relai's published review platforms, quoted exactly and never paraphrased"
+   ],
+   "novelty": "A new pull of reviews framed as a general social-proof carousel rather than the recurring weekly series, same template otherwise.",
+   "purpose": "Build trust through unedited third-party proof rather than another brand-voice claim.",
+   "rationale": "Proven, low-risk format that is currently underused on the board, and a refreshed batch of real reviews is a cheap high-trust asset this week.",
+   "shape": "carousel",
+   "source_kind": "format rerun",
+   "source_ref": "testimonial format, re-run with a fresh batch of reviews, following the existing \"Review of the week\" carousel.",
+   "subject": "fresh user review carousel",
+   "target_feeling": "Trust, \"other people like this too.\"",
+   "visual_direction": "Carousel, one review per slide, quote centered in plain type, reviewer first name and country in smaller type below it. A single orange quotation mark as the only accent. White background, logo bottom right on every slide, consistent template throughout."
+  }
+ ],
+ "dropped_count": 0,
+ "generated_at": "2026-12-14 08:13 CET",
+ "mock_palette_is_placeholder": true,
+ "status": "unreviewed",
+ "week": "2026-W51"
+}
