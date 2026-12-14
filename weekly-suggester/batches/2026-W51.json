@@ -1,0 +1,298 @@
+{
+ "batch_file": "weekly-suggester/batches/2026-W51.md",
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "dropped_count": 0,
+ "generated_at": "2026-12-14 08:05 CET",
+ "ranking_basis": "likes + (2 * reposts), 18 month half-life decay, weak proxy, no impression data",
+ "status": "unreviewed",
+ "suggestions": [
+  {
+   "brief": {
+    "caption": "Most skeptics come around eventually. That's how it goes with every new technology.",
+    "headline": "Every new technology faces skeptics first.",
+    "purpose": "Normalize skepticism as a normal early stage of adopting any new technology, building quiet conviction.",
+    "suggestion_id": "S01",
+    "target_feeling": "Calm reassurance, a sense that doubt now is just part of the pattern.",
+    "visual_direction": "Type treatment only, the headline large and centered on white. One word underlined in Relai orange. No chart, no icon. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "forward-looking implication"
+   ],
+   "id": "S01",
+   "rationale": "the original's zoom-out, conviction-over-time framing drew solid engagement for a short one-liner",
+   "source_id": "1968667412892373345",
+   "text": "Most skeptics come around eventually.\nThat's how it goes with every new technology.",
+   "theme": "skepticism to conviction",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Still planning to name my kid Saylor. No committee can stop me.",
+    "headline": "Naming my kid Saylor.",
+    "purpose": "Light community humor to build in-group identity and shareability.",
+    "suggestion_id": "S02",
+    "target_feeling": "Playful, a knowing smile from people already in on the joke.",
+    "visual_direction": "Prop shot of a simple name tag or card with 'Saylor' handwritten on it, name in Relai orange ink. No real person's likeness, no brand logos from other companies. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S02",
+   "rationale": "this kind of light, bravado humor was one of the better-performing non-educational posts in the archive",
+   "source_id": "1594415531703947265",
+   "text": "Still planning to name my kid Saylor.\nNo committee can stop me.",
+   "theme": "community humor",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "The best time to start was earlier. The second best time is today. That's the idea behind buying Bitcoin consistently over time.",
+    "headline": "The second best time is today.",
+    "purpose": "Teach the DCA mindset using the best-time, second-best-time framing.",
+    "suggestion_id": "S03",
+    "target_feeling": "Calm motivation to start today instead of waiting.",
+    "visual_direction": "Simple line chart showing evenly spaced purchase markers over time, flat and consistent, each marker a small Relai orange dot. No price axis numbers on the image. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S03",
+   "rationale": "keeps the original's regret-framing popularity but redirects it to the DCA mechanic instead of implying future gains",
+   "source_id": "1731718505907773626",
+   "text": "The best time to start was earlier.\nThe second best time is today.\nThat's the idea behind buying Bitcoin consistently over time.",
+   "theme": "dca mindset",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "What's one feature you wish the Relai app had? Tell us below.",
+    "headline": "What's missing from the Relai app?",
+    "purpose": "Collect product feedback directly from the community.",
+    "suggestion_id": "S04",
+    "target_feeling": "Invited to speak up, like the team is actually listening.",
+    "visual_direction": "Type treatment only, bold question centered on white. A single orange question mark as the one accent element. No app screenshot. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S04",
+   "rationale": "direct questions to the audience like this one drew solid replies without needing any hype",
+   "source_id": "1961025720047816916",
+   "text": "What's one feature you wish the Relai app had?\nTell us below.",
+   "theme": "product feedback",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "GM to everyone still building through the noise. Consistency wins.",
+    "headline": "GM to everyone still building.",
+    "purpose": "Daily community greeting that reinforces consistency as the core value.",
+    "suggestion_id": "S05",
+    "target_feeling": "Steady, encouraging, part of a shared routine.",
+    "visual_direction": "Type treatment only, headline centered on white, 'GM' set in Relai orange as the one accent. No sunrise graphic, no illustration. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S05",
+   "rationale": "casual GM posts aimed at the Bitcoin community were a recurring, reliable format in the archive",
+   "source_id": "1637378626575560707",
+   "text": "GM to everyone still building through the noise.\nConsistency wins.",
+   "theme": "community gm",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "We'll never publish a public address for proof of reserves. We don't need one. Hold your own keys and you don't have to trust ours.",
+    "headline": "Hold your own keys. No proof needed.",
+    "purpose": "Explain why Relai does not publish a proof-of-reserves address, using self-custody as the real proof.",
+    "suggestion_id": "S06",
+    "target_feeling": "Trust earned through design, not through a promise.",
+    "visual_direction": "Two-column comparison: 'Trust us' with a crossed-out mark versus 'Hold your own keys' with a checkmark in Relai orange. No address strings or wallet screenshots. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S06",
+   "rationale": "reframes the original's proof-of-reserves jab into a clean self-custody argument",
+   "source_id": "2060717670152982672",
+   "text": "We'll never publish a public address for proof of reserves.\nWe don't need one.\nHold your own keys and you don't have to trust ours.",
+   "theme": "self-custody proof",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Thank you.",
+    "headline": "There would be no Relai without you.",
+    "purpose": "Thank the community and build goodwill.",
+    "suggestion_id": "S07",
+    "target_feeling": "Warm, genuine gratitude.",
+    "visual_direction": "Type treatment only, headline large and centered on white. A single small orange dot or heart mark beneath it as the one accent. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S07",
+   "rationale": "simple thank-you posts like this one performed well and need almost no rewriting to fit current voice",
+   "source_id": "1701637544671433150",
+   "text": "There would be no Relai without you.\nThank you.",
+   "theme": "community gratitude",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "That's part of why this community keeps growing.",
+    "headline": "Bitcoiners are some of the most generous people around.",
+    "purpose": "Celebrate the generosity of the Bitcoin community and reinforce belonging.",
+    "suggestion_id": "S08",
+    "target_feeling": "Pride in being part of a generous, growing community.",
+    "visual_direction": "Type treatment only, bold headline centered on white, the word 'generous' underlined in Relai orange. No people illustrations. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S08",
+   "rationale": "praising the community's culture was a consistent engagement driver in the archive",
+   "source_id": "1613629387185786895",
+   "text": "Bitcoiners are some of the most generous, helpful people around.\nThat's part of why this community keeps growing.",
+   "theme": "community generosity",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Billions can move in a single Bitcoin transaction for a tiny fee. No bank, government, or middleman has to approve it. That's the point.",
+    "headline": "No bank has to approve it.",
+    "purpose": "Explain the core Bitcoin mechanic of permissionless, low-fee value transfer.",
+    "suggestion_id": "S09",
+    "target_feeling": "Quiet awe at how the system actually works.",
+    "visual_direction": "Simple side-by-side comparison of two numbers in sharply contrasting size, amount moved versus fee paid, with the fee figure highlighted in Relai orange. No logos of banks or other brands. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S09",
+   "rationale": "concrete, mechanic-focused posts about Bitcoin's properties outperformed vaguer hype lines in the archive",
+   "source_id": "1682065328359063563",
+   "text": "Billions can move in a single Bitcoin transaction for a tiny fee.\nNo bank, government, or middleman has to approve it.\nThat's the point.",
+   "theme": "bitcoin mechanics",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "The economy isn't looking great right now. Some people see Bitcoin as a hedge against exactly that kind of uncertainty.",
+    "headline": "Some see Bitcoin as a hedge against this.",
+    "purpose": "Present Bitcoin as a hedge using an educational, non-directive frame tied to current economic uncertainty.",
+    "suggestion_id": "S10",
+    "target_feeling": "Thoughtful concern that turns toward self-reliance, not alarm.",
+    "visual_direction": "Type treatment only, headline centered on white, 'hedge' set in Relai orange as the one accent. No price chart, no economic indicator graphics that could read as a forecast. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "investment framing"
+   ],
+   "id": "S10",
+   "rationale": "macro-commentary tied to Bitcoin resonated in the original, reframed here as a perspective rather than a solution claim",
+   "source_id": "1554530469135273984",
+   "text": "The economy isn't looking great right now.\nSome people see Bitcoin as a hedge against exactly that kind of uncertainty.",
+   "theme": "bitcoin as hedge",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Still true. Maybe more than ever.",
+    "headline": "Not your keys, not your coins.",
+    "purpose": "Reinforce the self-custody principle as a timeless, non-negotiable truth.",
+    "suggestion_id": "S11",
+    "target_feeling": "Firm, grounded conviction.",
+    "visual_direction": "Type treatment only, bold headline centered on white, the word 'keys' set in Relai orange. No padlock or key illustration. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S11",
+   "rationale": "this exact message was one of the archive's most repeated and best-performing self-custody lines",
+   "source_id": "1557329059310628864",
+   "text": "Not your keys, not your coins.\nStill true. Maybe more than ever.",
+   "theme": "self-custody reminder",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin's supply is capped at 21 million. Fiat currencies can be printed without limit. That difference is worth thinking about.",
+    "headline": "21 million. No more, ever.",
+    "purpose": "Contrast Bitcoin's fixed supply with unlimited fiat issuance to prompt reflection.",
+    "suggestion_id": "S12",
+    "target_feeling": "Clear-eyed, a reason to pause and think.",
+    "visual_direction": "Comparison device of two bars, one capped and solid in Relai orange labeled 21M, one open-ended and fading to the edge of the frame in grey. No currency symbols or banknote imagery. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S12",
+   "rationale": "the finite-versus-infinite contrast was a recurring, well-performing talking point in the archive",
+   "source_id": "1659235396386189317",
+   "text": "Bitcoin's supply is capped at 21 million.\nFiat currencies can be printed without limit.\nThat difference is worth thinking about.",
+   "theme": "scarcity vs fiat",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Tough markets test conviction. Long-term holders are shaped in times like these.",
+    "headline": "Long-term holders are shaped in times like these.",
+    "purpose": "Build long-term conviction by framing tough markets as formative rather than discouraging.",
+    "suggestion_id": "S13",
+    "target_feeling": "Steady resolve, not urgency or excitement.",
+    "visual_direction": "Type treatment only, bold headline centered on white, the word 'shaped' set in Relai orange. No price chart, no candlestick imagery, to avoid any reading as a buy signal. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "outcome framing"
+   ],
+   "id": "S13",
+   "rationale": "echoes the original's bear-market resilience framing that drew strong engagement",
+   "source_id": "1524642555853430784",
+   "text": "Tough markets test conviction.\nLong-term holders are shaped in times like these.",
+   "theme": "long-term conviction",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "GM. Friendly reminder: a self-custodial wallet means your Bitcoin is actually yours.",
+    "headline": "Your Bitcoin, actually yours.",
+    "purpose": "Remind the community of the difference between holding on an exchange and holding in a self-custodial wallet.",
+    "suggestion_id": "S14",
+    "target_feeling": "Calm alertness, a nudge rather than a scare.",
+    "visual_direction": "Two-label comparison, 'Exchange' and 'Self-custodial wallet', with a single checkmark in Relai orange next to the self-custodial label only. No exchange logos or brand names. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S14",
+   "rationale": "casual GM self-custody reminders were a consistent, well-liked recurring format in the archive",
+   "source_id": "1979115993336041623",
+   "text": "GM.\nFriendly reminder: a self-custodial wallet means your Bitcoin is actually yours.",
+   "theme": "exchange risk reminder",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "What's the lowest price you ever bought Bitcoin at? Drop it below.",
+    "headline": "What was your first Bitcoin price?",
+    "purpose": "Engagement post inviting the community to share their Bitcoin purchase history.",
+    "suggestion_id": "S15",
+    "target_feeling": "Nostalgic, chatty, easy to reply to.",
+    "visual_direction": "Type treatment only, bold question centered on white, the word 'first' set in Relai orange. No specific price figures or charts on the image. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S15",
+   "rationale": "nostalgic price-reflection questions drove solid replies in the original without making any forward claims",
+   "source_id": "1659613135488073736",
+   "text": "What's the lowest price you ever bought Bitcoin at?\nDrop it below.",
+   "theme": "price history engagement",
+   "type": "rewrite"
+  }
+ ],
+ "week": "2026-W51"
+}
