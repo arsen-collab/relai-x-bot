@@ -1,0 +1,300 @@
+{
+ "batch_file": "weekly-suggester/batches/2026-W52.md",
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "dropped_count": 1,
+ "generated_at": "2026-12-20 21:36 CET",
+ "ranking_basis": "likes + (2 * reposts), 18 month half-life decay, weak proxy, no impression data",
+ "status": "unreviewed",
+ "suggestions": [
+  {
+   "brief": {
+    "caption": "Still sounds like a broken record, but it's true. If you don't hold your own keys, you don't really hold your Bitcoin.",
+    "headline": "Not your keys, not your Bitcoin.",
+    "purpose": "Reinforce the core self-custody principle so it lands as a reminder, not a cliche.",
+    "suggestion_id": "S01",
+    "target_feeling": "A knowing nod, like hearing an old truth that still holds.",
+    "visual_direction": "Typographic treatment only. The full line set large and centered, with the words \"your keys\" and \"your Bitcoin\" in Relai orange, rest in black. No icon, no illustration. Generous white space around the text. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S01",
+   "rationale": "One of the archive's best-performing self-custody lines, rewritten with the exact approved terms instead of the old casual phrasing.",
+   "source_id": "1703446464222122268",
+   "text": "Still sounds like a broken record, but it's true:\nNot your keys, not your Bitcoin.",
+   "theme": "self-custody basics",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "1 Bitcoin in a self-custodial wallet beats 10 sitting on an exchange. Control matters more than the number.",
+    "headline": "1 BTC you control beats 10 you don't.",
+    "purpose": "Make the control-over-quantity idea concrete with a direct visual comparison.",
+    "suggestion_id": "S02",
+    "target_feeling": "A quiet reality check that reframes what 'more' actually means.",
+    "visual_direction": "Side by side comparison device: left block shows a single simple wallet icon labeled nothing but visually 'whole', right block shows a stack of ten faint icons behind a generic exchange-style outline, slightly greyed out. Left block gets the Relai orange accent to mark it as the stronger side. No brand names or logos other than Relai's. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S02",
+   "rationale": "Source did well despite low reach, and the comparison mechanic (custody over quantity) is a recurring archive theme worth reinforcing.",
+   "source_id": "1995499941838340353",
+   "text": "1 Bitcoin in a self-custodial wallet beats 10 sitting on an exchange.\nControl matters more than the number.",
+   "theme": "self-custody control",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "You don't just own your Bitcoin. You hold it for whoever comes after you.",
+    "headline": "You hold it for whoever comes after you.",
+    "purpose": "Frame self-custody as stewardship across time, not just personal ownership.",
+    "suggestion_id": "S03",
+    "target_feeling": "A sense of weight and responsibility, calm rather than heavy.",
+    "visual_direction": "Typographic treatment. Two lines stacked, the first line smaller and grey ('You don't just own your Bitcoin.'), the second line large and in Relai orange ('You hold it for whoever comes after you.'). No imagery, no icon. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S03",
+   "rationale": "Solid engagement on the original stewardship framing, updated to singular Bitcoin and cleaner wording.",
+   "source_id": "1650893932706791424",
+   "text": "You don't just own your Bitcoin.\nYou hold it for whoever comes after you.",
+   "theme": "self-custody stewardship",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "The most valuable Bitcoin is the Bitcoin you actually hold. In your own wallet, with your own keys.",
+    "headline": "The Bitcoin you actually hold.",
+    "purpose": "Make the point that custody, not quantity, is what gives Bitcoin its value.",
+    "suggestion_id": "S04",
+    "target_feeling": "Clarity, like a fog clearing on what actually matters.",
+    "visual_direction": "Typographic treatment. The word 'hold' set much larger than the rest of the headline and in Relai orange, rest in black, same baseline. No icon. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S04",
+   "rationale": "Self-custody is a consistently strong archive theme, this keeps the original point but tightens the wording.",
+   "source_id": "1778453454757007380",
+   "text": "The most valuable Bitcoin is the Bitcoin you actually hold.\nIn your own wallet, with your own keys.",
+   "theme": "self-custody value",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "If someone else can limit how much Bitcoin you withdraw, it was never really yours.",
+    "headline": "If they can limit your withdrawal, it isn't yours.",
+    "purpose": "Challenge the assumption that balances on third-party platforms are truly owned.",
+    "suggestion_id": "S05",
+    "target_feeling": "A small jolt of recognition, not alarm.",
+    "visual_direction": "Single prop device: a simple padlock icon, centered, with a thin diagonal line through it suggesting a blocked action. Lock rendered in black line art, the diagonal block line in Relai orange. No other elements. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S05",
+   "rationale": "Good repost ratio on the original, the withdrawal-limit mechanic is a clear, concrete self-custody argument.",
+   "source_id": "1607441110607056898",
+   "text": "If someone else can limit how much Bitcoin you withdraw, it was never really yours.",
+   "theme": "self-custody control",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin isn't really about saving money. It's about saving time.",
+    "headline": "Bitcoin is about saving time.",
+    "purpose": "Reframe Bitcoin's value proposition away from money and toward time.",
+    "suggestion_id": "S06",
+    "target_feeling": "A reflective pause, the kind that makes someone re-read the line.",
+    "visual_direction": "Typographic treatment contrasting two words: 'money' shown struck through or faded grey, 'time' set large in Relai orange directly below it. No icon, no clock imagery. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "savings terminology"
+   ],
+   "id": "S06",
+   "rationale": "Strong likes on the original aphorism, kept nearly intact since the point is philosophical, not a product claim.",
+   "source_id": "1560320118604738560",
+   "text": "Bitcoin isn't really about saving money.\nIt's about saving time.",
+   "theme": "bitcoin philosophy",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Shoutout to every bitcoiner who takes the time to explain Bitcoin to someone new. That patience is how this grows.",
+    "headline": "Thanks for explaining Bitcoin, one more time.",
+    "purpose": "Celebrate the community behavior of patiently explaining Bitcoin to newcomers.",
+    "suggestion_id": "S07",
+    "target_feeling": "Warmth and appreciation, a small thank you that feels genuine.",
+    "visual_direction": "Single prop device: one simple speech bubble outline, centered, empty inside except a small orange dot in the corner of the bubble. No face, no illustration. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S07",
+   "rationale": "Community-appreciation posts performed well in the archive, this keeps the warmth without the slang.",
+   "source_id": "1588600716771397632",
+   "text": "Shoutout to every bitcoiner who takes the time to explain Bitcoin to someone new.\nThat patience is how this grows.",
+   "theme": "community education",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Some traditions are worth keeping.",
+    "headline": "Bitcoin Pizza Day. May 22.",
+    "purpose": "Mark Bitcoin Pizza Day as a lighthearted cultural moment worth noting.",
+    "suggestion_id": "S08",
+    "target_feeling": "A small smile, nostalgic and in on the joke.",
+    "visual_direction": "Single prop device: a plain line-art pizza slice icon, centered, simple and flat. The crust outline in black, one small accent detail in Relai orange. No photography, no illustration beyond the single icon. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S08",
+   "rationale": "The original pizza-day post landed well, this version keeps the reference clean and simple for a more literate audience.",
+   "source_id": "1659409292305264643",
+   "text": "Bitcoin Pizza Day is the 22nd.\nSome traditions are worth keeping.",
+   "theme": "bitcoin pizza day",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Still bullish on Bitcoin, long term. GM.",
+    "headline": "GM. Still long term.",
+    "purpose": "Post a casual, low-stakes long-term conviction line for the X crowd's morning scroll.",
+    "suggestion_id": "S09",
+    "target_feeling": "Easy, confident, part of the daily rhythm of the timeline.",
+    "visual_direction": "Typographic treatment only. 'GM' set very large in Relai orange, 'still long term' set small underneath in black. No sunrise graphic, no illustration. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S09",
+   "rationale": "The casual conviction plus GM format got solid traction originally, kept as a sentiment line with no price claim.",
+   "source_id": "1624350279188770816",
+   "text": "Still bullish on Bitcoin, long term. GM.",
+   "theme": "long-term conviction",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Regret not starting a Bitcoin auto-invest plan five years ago? The second best time to start is today.",
+    "headline": "The second best time to start is today.",
+    "purpose": "Nudge toward starting consistent Bitcoin purchases now, without implying past price gains.",
+    "suggestion_id": "S10",
+    "target_feeling": "Gentle encouragement, not pressure or urgency.",
+    "visual_direction": "Typographic treatment only. The headline set large and centered, 'today' in Relai orange, rest in black. No calendar icon, no chart. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "buying opportunity framing"
+   ],
+   "id": "S10",
+   "rationale": "Original had strong repost numbers, reframed around starting a recurring plan instead of a price-timing call.",
+   "source_id": "1704913379989828020",
+   "text": "Regret not starting a Bitcoin plan 5 years ago?\nThe second best time to start is today.",
+   "theme": "dca consistency",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "El Salvador onboarded a third of its population onto Bitcoin in under a month. Saying Bitcoin is too complicated isn't really an excuse anymore.",
+    "headline": "Bitcoin isn't too complicated anymore.",
+    "purpose": "Counter the 'Bitcoin is too complicated' objection using a real-world adoption example.",
+    "suggestion_id": "S11",
+    "target_feeling": "Mild surprise that pushes back on a common excuse.",
+    "visual_direction": "Simple fill-chart device: a row of plain silhouette icons representing people, with roughly a third of them filled in Relai orange and the rest left as grey outlines. No numbers or labels on the image. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "unverified statistic"
+   ],
+   "id": "S11",
+   "rationale": "One of the higher-performing older posts, the accessibility argument still holds, stat kept as originally stated.",
+   "source_id": "1454106751696084994",
+   "text": "El Salvador onboarded a third of its population onto Bitcoin in under a month.\nSaying Bitcoin is too complicated isn't really an excuse anymore.",
+   "theme": "bitcoin accessibility",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Proof of reserves only proves a snapshot, not control. That's why we keep coming back to self-custody.",
+    "headline": "A snapshot isn't control.",
+    "purpose": "Explain why proof of reserves doesn't replace self-custody.",
+    "suggestion_id": "S12",
+    "target_feeling": "A clear-eyed correction to a common misconception.",
+    "visual_direction": "Typographic treatment only. 'snapshot' set in grey, 'control' set in Relai orange, both large, stacked on separate lines. No camera icon, no illustration. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S12",
+   "rationale": "Turns the old teaser post into a standalone educational point that fits the recurring self-custody theme.",
+   "source_id": "1602321086829453313",
+   "text": "Proof of reserves only proves a snapshot, not control.\nThat's why we keep coming back to self-custody.",
+   "theme": "proof of reserves education",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Every Bitcoin purchase is one more person choosing to hold their own money. Small, but it adds up.",
+    "headline": "One more person holding their own money.",
+    "purpose": "Show self-custody adoption as a cumulative, individual choice rather than an abstract trend.",
+    "suggestion_id": "S13",
+    "target_feeling": "A sense of quiet momentum building.",
+    "visual_direction": "Simple accumulation device: a row of small square icons increasing in a staircase pattern left to right, the rightmost and tallest ones filled in Relai orange, the rest in light grey outline. No numbers or axis labels. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "unverified claim"
+   ],
+   "id": "S13",
+   "rationale": "Decent engagement on the original, softened from an unverifiable 'better world' claim to a behavior-based observation.",
+   "source_id": "1626663521785192448",
+   "text": "Every Bitcoin purchase is one more person choosing to hold their own money.\nSmall, but it adds up.",
+   "theme": "self-custody adoption",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Morning routine: wake up, check the news, stack some sats, repeat.",
+    "headline": "Wake up. Check news. Stack sats. Repeat.",
+    "purpose": "Post a light, humorous routine line that bitcoiners will recognize in themselves.",
+    "suggestion_id": "S14",
+    "target_feeling": "A knowing laugh, casual and self-aware.",
+    "visual_direction": "Typographic list treatment: the four steps stacked vertically like a checklist, each on its own line, 'stack sats' set in Relai orange and the rest in black. No checkmarks or icons. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S14",
+   "rationale": "The light, repeatable-routine format did well originally, kept the humor and the approved 'stack sats' phrase.",
+   "source_id": "1655492734889897984",
+   "text": "Morning routine:\nWake up. Check the news. Stack some sats. Repeat.",
+   "theme": "stacking sats humor",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "There are 21 million Bitcoin that will ever exist. Most of them are already mined.",
+    "headline": "Scarcity isn't a marketing line. It's math.",
+    "purpose": "Make Bitcoin's fixed supply feel concrete rather than abstract.",
+    "suggestion_id": "S15",
+    "target_feeling": "A grounded sense of certainty, scarcity as fact not slogan.",
+    "visual_direction": "Simple fill-bar device: a single horizontal bar, mostly filled in Relai orange to represent the portion already mined, with a thin unfilled grey segment at the end representing what's left. No numbers or percentage labels on the image. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S15",
+   "rationale": "Original scarcity joke landed well (95 likes); rewritten to state the supply fact plainly without a precise, dated circulation number that could go stale.",
+   "source_id": "1596188213093322754",
+   "text": "There are 21 million Bitcoin that will ever exist.\nMost of them are already mined.\nScarcity isn't a marketing line, it's math.",
+   "theme": "bitcoin scarcity",
+   "type": "rewrite"
+  }
+ ],
+ "week": "2026-W52"
+}
