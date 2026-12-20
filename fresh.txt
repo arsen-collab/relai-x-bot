@@ -19,7 +19,6 @@
 #
 # Empty is the normal state. When this file has no tweets the bot exits
 # before any API call, so it costs nothing.
-How did you get your mom to hold her own Bitcoin?
 Someday your grandkids will ask why you never bought Bitcoin\n\nDon't be that grandpa
 How to protect yourself from Bitcoin crashes:\n\nThink in Bitcoin\n\n1 BTC = 1 BTC
 Owning Bitcoin is the best insurance policy you can have\n\nProve me otherwise
