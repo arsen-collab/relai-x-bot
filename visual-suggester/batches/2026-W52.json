@@ -1,0 +1,207 @@
+{
+ "batch_file": "visual-suggester/batches/2026-W52.md",
+ "board_snapshot": {
+  "concept_count": 47,
+  "newest": "2026-09-09"
+ },
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "concepts": [
+  {
+   "caption": "Bitcoin has no pre-mine, no insiders, no initial investors, no website, no office, no marketing budget, no CEO. Yeah, we'd say it's pretty fair.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "type_only",
+   "headline": "BITCOIN IS PRETTY FAIR",
+   "id": "V01",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"180\" font-family=\"sans-serif\" font-size=\"72\" font-weight=\"bold\" fill=\"#3D3D3D\">BITCOIN IS PRETTY</text><text x=\"80\" y=\"270\" font-family=\"sans-serif\" font-size=\"72\" font-weight=\"bold\" fill=\"#111111\">FAIR</text><text x=\"80\" y=\"420\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"normal\" fill=\"#BFBFBF\">No ads.</text><text x=\"80\" y=\"470\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"normal\" fill=\"#BFBFBF\">No charts.</text><text x=\"80\" y=\"520\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"normal\" fill=\"#BFBFBF\">No noise.</text><text x=\"80\" y=\"570\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"normal\" fill=\"#BFBFBF\">No hidden fees.</text><text x=\"80\" y=\"620\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"normal\" fill=\"#BFBFBF\">No nonsense.</text><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Businesses Want Bitcoin checklist",
+   "needs_check": [],
+   "novelty": "Same type_only checklist device, but the content is about Bitcoin's fair launch, not business adoption signals.",
+   "purpose": "Reinforce the fairness-of-launch argument for Bitcoin-curious followers using an already-approved line.",
+   "rationale": "Reuses a cheap, already-approved line in a format Paula already has a layout for, adding a second item to a lightly used format.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Bitcoin has no pre-mine / no insiders / no initial investors / no website / no office / no marketing budget / no CEO / Yeah, I'd say Bitcoin is pretty fair.\" (tightened for caption length)",
+   "subject": "Bitcoin has no insiders checklist",
+   "target_feeling": "A quiet nod of agreement, not hype.",
+   "visual_direction": "Type only. Large bold headline top, five short lines below in lighter weight each starting with 'No', one word in the headline (FAIR) set in Relai orange, nothing else on the frame, generous white space, logo bottom right."
+  },
+  {
+   "caption": "In 2021, El Salvador became the first country to adopt Bitcoin as legal tender. Since then, more governments and sovereign funds have started holding Bitcoin in reserve. This is a historical note, not a forecast.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "then_now",
+   "headline": "EL SALVADOR WAS FIRST. IT WASN'T THE LAST.",
+   "id": "V02",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"120\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#3D3D3D\">EL SALVADOR WAS FIRST.</text><text x=\"80\" y=\"185\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#3D3D3D\">IT WASN'T THE LAST.</text><line x1=\"540\" y1=\"260\" x2=\"540\" y2=\"900\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><text x=\"100\" y=\"320\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#3D3D3D\">2021</text><rect x=\"100\" y=\"360\" width=\"380\" height=\"60\" fill=\"#3D3D3D\"/><rect x=\"100\" y=\"420\" width=\"380\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"100\" y=\"480\" width=\"380\" height=\"60\" fill=\"#3D3D3D\"/><text x=\"100\" y=\"650\" font-family=\"sans-serif\" font-size=\"90\" font-weight=\"bold\" fill=\"#3D3D3D\">1</text><text x=\"620\" y=\"320\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#3D3D3D\">2026</text><rect x=\"620\" y=\"360\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"700\" y=\"360\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"780\" y=\"360\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"620\" y=\"440\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"700\" y=\"440\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><rect x=\"780\" y=\"440\" width=\"60\" height=\"60\" fill=\"#BFBFBF\"/><text x=\"620\" y=\"650\" font-family=\"sans-serif\" font-size=\"90\" font-weight=\"bold\" fill=\"#111111\">13</text><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Bitcoin HODL — Adoption Timeline",
+   "needs_check": [
+    "Exact current count of nation-states or sovereign entities holding Bitcoin in reserve as of 2026, from a nameable public source, before this figure goes on the image."
+   ],
+   "novelty": "Uses the then_now two-point structure on nation-state adoption specifically, a subject not covered by the existing multi-step adoption timeline.",
+   "purpose": "Give the nation-state adoption narrative a first visual asset, building credibility through historical fact rather than speculation.",
+   "rationale": "Fills a format with zero items on the board and revives a theme with strong historical engagement.",
+   "shape": "single image",
+   "source_kind": "archive theme",
+   "source_ref": "El Salvador legal tender tweets performed well historically (854 likes 2021-06-06, 591 likes 2021-09-20), showing nation-state adoption is an engaging theme.",
+   "subject": "Nation-state Bitcoin adoption since 2021",
+   "target_feeling": "Quiet validation that adoption is widening, not urgency to buy.",
+   "visual_direction": "Two-column then_now layout. Left column labeled 2021 with a simple El Salvador flag silhouette and one verified figure. Right column labeled 2026 with a simple icon representing multiple states and one verified figure. Relai orange accent on the 2026 figure only, otherwise plain, generous white space, logo bottom right."
+  },
+  {
+   "caption": "Here's what buying €25 of Bitcoin every week would have looked like over the last few years, using real historical prices. Past performance only, not a forecast or a guarantee of future results.",
+   "compliance": "unapproved",
+   "flags": [
+    "past performance",
+    "past-performance claims without context, needs the forward-looking disclaimer visible in caption"
+   ],
+   "format": "step_compounding",
+   "headline": "€25 A WEEK. WATCH IT GROW.",
+   "id": "V03",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"160\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">€25 A WEEK.</text><text x=\"80\" y=\"225\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">WATCH IT GROW.</text><text x=\"80\" y=\"620\" font-family=\"sans-serif\" font-size=\"90\" font-weight=\"bold\" fill=\"#111111\">245'000 sats</text><text x=\"80\" y=\"700\" font-family=\"sans-serif\" font-size=\"90\" font-weight=\"bold\" fill=\"#111111\">CHF 1'250</text><text x=\"80\" y=\"760\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#BFBFBF\">6 MONTHS</text><circle cx=\"500\" cy=\"1260\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "3% inflation — what it actually costs you (carousel)",
+   "needs_check": [
+    "All cumulative sats and currency totals must be pulled directly from Relai's own backtest tool for the real historical period shown, not estimated."
+   ],
+   "novelty": "Different mechanic entirely: this advances a real DCA calculation across time rather than illustrating inflation's cost with a two-line chart.",
+   "purpose": "Show the DCA mechanic moving over time rather than describing it, using Relai's own backtest data.",
+   "rationale": "First use of an empty format, paired with a mechanic-first idea the copy principles favor over outcome framing.",
+   "shape": "carousel",
+   "source_kind": "net new",
+   "source_ref": "No existing format shows a calculation advancing slide by slide. Fills a cataloged format with zero items on the board.",
+   "subject": "Weekly Bitcoin DCA growth over time",
+   "target_feeling": "Calm realization that small, consistent amounts add up, no excitement spike.",
+   "visual_direction": "Carousel, each slide advances the same calculation one time interval further (6 months, 1 year, 2 years, 3 years). Running total in sats and local currency shown large each slide, Relai orange accent on the number that changed. No chart lines, just the growing figure. Logo bottom right every slide."
+  },
+  {
+   "caption": "One more review from a Relai user. Name, country, and source link go here once the exact quote is pulled from a published review. Nothing paraphrased, nothing added.",
+   "compliance": "unapproved",
+   "flags": [
+    "invented testimonial risk until a real quote is sourced"
+   ],
+   "format": "testimonial",
+   "headline": "“Finally, Bitcoin without the middleman.”",
+   "id": "V04",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"560\" font-family=\"sans-serif\" font-size=\"48\" font-weight=\"normal\" fill=\"#3D3D3D\" text-anchor=\"middle\">“Finally, Bitcoin without</text><text x=\"540\" y=\"620\" font-family=\"sans-serif\" font-size=\"48\" font-weight=\"normal\" fill=\"#3D3D3D\" text-anchor=\"middle\">the middleman.”</text><text x=\"540\" y=\"700\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#BFBFBF\" text-anchor=\"middle\">Name, Country</text><text x=\"980\" y=\"1270\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#BFBFBF\" text-anchor=\"end\">source: example.com</text><circle cx=\"460\" cy=\"1260\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Review of the week — Carousel (EN)",
+   "needs_check": [
+    "The exact review text, reviewer name, country, and source URL must be pulled verbatim from a published review (App Store, Trustpilot, etc). The quote above is a placeholder and must not go to production unverified."
+   ],
+   "novelty": "Same format, different underlying review once one is sourced. The headline shown here is a placeholder, not a real quote yet.",
+   "purpose": "Keep the testimonial format alive with a fresh, real review instead of reusing the one already on the board.",
+   "rationale": "Testimonial format has only one item on the board and real reviews are the cheapest, lowest-risk content Relai has.",
+   "shape": "carousel",
+   "source_kind": "format rerun",
+   "source_ref": "testimonial format, board item 'Review of the week'",
+   "subject": "Real user review on self-custody ease",
+   "target_feeling": "Trust from a real voice, not a polished marketing line.",
+   "visual_direction": "Single quote per slide, name and country below in small type, source URL in the corner. Same consistent template as prior testimonial slides. No accent color on the text itself, logo bottom right."
+  },
+  {
+   "caption": "There will only ever be 21 million Bitcoin. Not 21 million and one. That's written into the code, not decided by a committee.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "big_number",
+   "headline": "FIXED. FOREVER.",
+   "id": "V05",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"200\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">FIXED. FOREVER.</text><text x=\"540\" y=\"720\" font-family=\"sans-serif\" font-size=\"110\" font-weight=\"bold\" fill=\"#111111\" text-anchor=\"middle\">21,000,000</text><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Instagram post: Relai users are buying (bear market conviction)",
+   "needs_check": [],
+   "novelty": "Uses the protocol's fixed supply cap as the big number instead of a Relai usage metric, a different kind of claim entirely.",
+   "purpose": "State the scarcity fact plainly for an audience that already knows it, as a clean reminder post.",
+   "rationale": "Big_number has only one item on the board and this is a well-established, verification-free fact that needs no sourcing.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Euro supply: ♾ / Bitcoin supply: 21 million / Act accordingly.\"",
+   "subject": "Bitcoin's fixed 21 million supply",
+   "target_feeling": "Calm certainty, the kind that doesn't need convincing.",
+   "visual_direction": "Big_number layout. The figure 21,000,000 set at display size, centered, Relai orange on the figure only. Headline sits above it in smaller weight. Nothing else in frame, generous white space, logo bottom right."
+  },
+  {
+   "caption": "Five things people say about Bitcoin, and five short answers. No advice, just the facts as we see them.",
+   "compliance": "unapproved",
+   "flags": [
+    "no invented statistics, the environmental claim needs sourcing or removal"
+   ],
+   "format": "myth_rebuttal",
+   "headline": "BITCOIN MYTHS, ANSWERED.",
+   "id": "V06",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">BITCOIN MYTHS,</text><text x=\"80\" y=\"205\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">ANSWERED.</text><text x=\"80\" y=\"500\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#3D3D3D\">“Bitcoin is too complicated.”</text><text x=\"80\" y=\"570\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#111111\">It takes five minutes to start.</text><circle cx=\"460\" cy=\"1260\" r=\"10\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1260\" r=\"6\" fill=\"#BFBFBF\"/><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Bitcoin misconceptions — debunked",
+   "needs_check": [
+    "Confirm the specific five myths used in the existing '5 Bitcoin misconceptions — debunked' carousel to avoid repeating the same set.",
+    "The environmental rebuttal slide (renewable/stranded energy claim) needs a nameable public source before it can be used, or should be dropped."
+   ],
+   "novelty": "Targets a different set of myths (timing, criminal use, environment, volatility, loss risk). The exact myths used in the existing carousel are not listed here, so overlap cannot be fully ruled out.",
+   "purpose": "Address a different set of common objections than the two myth carousels already on the board.",
+   "rationale": "Myth_rebuttal has only two items on the board and the objection-answer format reliably performs on the archive.",
+   "shape": "carousel",
+   "source_kind": "archive theme",
+   "source_ref": "Objection-style tweets perform consistently (e.g. 'Rumors on the street there are only 21 million bitcoin', 'If Bitcoin is speculative, what do you call a $200k college loan'), showing myth-busting content resonates.",
+   "subject": "Five common Bitcoin objections answered",
+   "target_feeling": "Reassurance for someone who has heard these objections and wants a calm, short answer.",
+   "visual_direction": "Same myth_rebuttal template as prior carousels. One myth in quotes per slide, one-line rebuttal directly under it in Relai orange, consistent layout throughout, generous white space, logo bottom right every slide."
+  },
+  {
+   "caption": "If you don't hold the keys, you don't actually hold the Bitcoin. Self-custody means only you have them.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "YOUR KEYS. YOUR BITCOIN.",
+   "id": "V07",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"80\" y=\"160\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">YOUR KEYS.</text><text x=\"80\" y=\"225\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\">YOUR BITCOIN.</text><circle cx=\"500\" cy=\"650\" r=\"70\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><rect x=\"560\" y=\"635\" width=\"220\" height=\"30\" fill=\"#3D3D3D\"/><rect x=\"760\" y=\"665\" width=\"20\" height=\"30\" fill=\"#3D3D3D\"/><rect x=\"730\" y=\"665\" width=\"20\" height=\"40\" fill=\"#3D3D3D\"/><rect x=\"455\" y=\"560\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#111111\"/><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "No One Can Freeze It",
+   "needs_check": [
+    "Check whether 'Week 36 type treatments' already put the 'not your keys, not your bitcoin' phrase on image, since this concept echoes that message in a different device."
+   ],
+   "novelty": "Uses a neutral, literal object (a key) rather than a threat-based metaphor, a calmer register than the existing single_prop set.",
+   "purpose": "Give the self-custody principle a physical, instantly-readable image distinct from the existing hostage and freezing metaphors.",
+   "rationale": "Single_prop is lightly used and this metaphor reads in under a second with no caption needed, matching the format's own rule.",
+   "shape": "single image",
+   "source_kind": "net new",
+   "source_ref": "A literal key metaphor for self-custody has not been used in the single_prop format yet; existing props lean on threat imagery (hostage, frozen, melting).",
+   "subject": "A single key as self-custody metaphor",
+   "target_feeling": "A clean, almost obvious realization, no fear framing.",
+   "visual_direction": "Single_prop. One plain metal key on an empty surface, nothing else in frame, Relai orange on the keyring tag only. No hands, no lock, no second object. Generous white space, logo bottom right."
+  },
+  {
+   "caption": "Hal Finney wrote this in 1994, over a decade before Bitcoin existed. He went on to receive the first Bitcoin transaction ever sent.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "new_format",
+   "headline": "If you want to change the world, don't protest. Write code.",
+   "id": "V08",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><rect x=\"140\" y=\"400\" width=\"800\" height=\"500\" rx=\"12\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"3\"/><line x1=\"140\" y1=\"460\" x2=\"940\" y2=\"460\" stroke=\"#3D3D3D\" stroke-width=\"2\"/><circle cx=\"175\" cy=\"430\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"205\" cy=\"430\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"235\" cy=\"430\" r=\"8\" fill=\"#BFBFBF\"/><text x=\"180\" y=\"540\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\"><tspan fill=\"#111111\">// </tspan>IF YOU WANT TO CHANGE</text><text x=\"180\" y=\"590\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\"><tspan fill=\"#111111\">// </tspan>THE WORLD, DON'T PROTEST.</text><text x=\"180\" y=\"640\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\"><tspan fill=\"#111111\">// </tspan>WRITE CODE.</text><rect x=\"980\" y=\"1300\" width=\"60\" height=\"20\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Lines of Code",
+   "needs_check": [
+    "Confirm '5 Lines of Code' board item's intended content to avoid duplicating this exact idea.",
+    "Verify the historical claim that Hal Finney received the first Bitcoin transaction, standard but worth a source check before publishing."
+   ],
+   "novelty": "Pairs the code-snippet visual device specifically with the Hal Finney quote, rather than a generic code listing; '5 Lines of Code' has no format or copy specified yet so overlap is possible and should be checked.",
+   "purpose": "Give an already-approved historical quote a distinct, text-as-code visual treatment aimed at the more technical end of the X audience.",
+   "rationale": "Uses the code-snippet device named in the design brief's own visual rules, which has no dedicated catalog format yet, on a line already cleared for use.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"If you want to change the world, don't protest. Write code! - Hal Finney in 1994\"",
+   "subject": "Hal Finney quote as code comment",
+   "target_feeling": "A small spark of respect for Bitcoin's pre-history, understated rather than reverent.",
+   "visual_direction": "A plain code editor window as the single visual device, the quote rendered as a code comment line (// prefix), monospace block, Relai orange on the // marks only, otherwise flat background, no other UI chrome. Generous white space around the window, logo bottom right."
+  }
+ ],
+ "dropped_count": 0,
+ "generated_at": "2026-12-20 21:47 CET",
+ "mock_palette_is_placeholder": true,
+ "status": "unreviewed",
+ "week": "2026-W52"
+}
