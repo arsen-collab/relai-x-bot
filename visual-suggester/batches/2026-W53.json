@@ -1,0 +1,214 @@
+{
+ "batch_file": "visual-suggester/batches/2026-W53.md",
+ "board_snapshot": {
+  "concept_count": 47,
+  "newest": "2026-09-09"
+ },
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "concepts": [
+  {
+   "caption": "Proof of work secures Bitcoin through energy and computation, not trust in any person or institution. Proof of stake relies on validators choosing to behave. One depends on physics. The other depends on people staying honest. Bitcoin runs on proof of work.",
+   "compliance": "unapproved",
+   "flags": [
+    "references proof of stake, a mechanism used by other cryptocurrencies. The underlying line is already compliance-approved, but confirm the image reads as explaining Bitcoin's own security, not comparing to a named altcoin"
+   ],
+   "format": "versus",
+   "headline": "TRUST MATH, NOT PEOPLE",
+   "id": "V01",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">TRUST MATH, NOT PEOPLE</text><line x1=\"540\" y1=\"220\" x2=\"540\" y2=\"1250\" stroke=\"#BFBFBF\" stroke-width=\"2\"/><text x=\"270\" y=\"520\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"bold\" fill=\"#111111\" text-anchor=\"middle\">PROOF OF WORK</text><text x=\"270\" y=\"570\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#3D3D3D\" text-anchor=\"middle\">Trust in math</text><text x=\"810\" y=\"520\" font-family=\"sans-serif\" font-size=\"36\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">PROOF OF STAKE</text><text x=\"810\" y=\"570\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#3D3D3D\" text-anchor=\"middle\">Trust in people</text><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Big Tech vs Bitcoin – Still Early",
+   "needs_check": [
+    "technical accuracy of the proof of work vs proof of stake description at a glance"
+   ],
+   "novelty": "Prior versus posts compare Bitcoin to an external brand or object. This is the first versus about an internal mechanism, Bitcoin's own consensus model against the alternative, rather than a brand comparison.",
+   "purpose": "Give the audience a sharp, sharable way to explain why Bitcoin's security model is different, without naming any other coin.",
+   "rationale": "Strong existing approved line that has never been given a visual, and versus is the natural shipped layout for a two-sided asymmetry.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"Proof of stake = Trust in people / Proof of work = Trust in math\"",
+   "subject": "Proof of work versus proof of stake",
+   "target_feeling": "Confident and a little smug about understanding the real distinction others gloss over.",
+   "visual_direction": "Classic versus split with thin vertical divider. Left side labelled 'Proof of Work' with the short line 'Trust in math' beneath it. Right side labelled 'Proof of Stake' with 'Trust in people' beneath it. Orange accent only on the Proof of Work side. No icons, no illustration, just type and the divider line. Generous white space, logo bottom right."
+  },
+  {
+   "caption": "If you hold 0.2 Bitcoin, you already hold more savings than the average European. Small amounts, bought consistently, add up over time.",
+   "compliance": "unapproved",
+   "flags": [
+    "savings terminology",
+    "unverified statistic: average European savings comparison must be sourced before the image is built, not approximated"
+   ],
+   "format": "big_number",
+   "headline": "0.2 BITCOIN. MORE THAN MOST EUROPEANS SAVE.",
+   "id": "V02",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"620\" font-family=\"sans-serif\" font-size=\"150\" font-weight=\"bold\" fill=\"#111111\" text-anchor=\"middle\">0.2 BTC</text><text x=\"540\" y=\"700\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#3D3D3D\" text-anchor=\"middle\">more than most Europeans save</text><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Instagram post: Relai users are buying (bear market conviction)",
+   "needs_check": [
+    "source for the claim that 0.2 Bitcoin exceeds average European savings, needs a nameable verified figure before this goes on an image"
+   ],
+   "novelty": "The existing big_number post is about aggregate user behavior. This one is about an individual's own small holding, a more personal and specific angle on the same format.",
+   "purpose": "Make a small, achievable Bitcoin holding feel significant rather than insignificant.",
+   "rationale": "Approved line with a genuinely strong hook, has not been given a big_number treatment yet and the format is underused on the board.",
+   "shape": "single image",
+   "source_kind": "evergreen line",
+   "source_ref": "\"If you have 0.2 Bitcoin, you already have more savings than most Europeans. Keep stacking.\"",
+   "subject": "0.2 Bitcoin holding versus European savings",
+   "target_feeling": "Quiet reassurance that what they already own matters.",
+   "visual_direction": "Big number '0.2 BTC' at display size, centered, orange. One line of context directly beneath it in a smaller weight. Nothing else in frame, no chart, no icon. Logo bottom right."
+  },
+  {
+   "caption": "No pre-mine. No founders' share. No initial investors. No CEO. No marketing budget. Bitcoin launched with nothing but open code, and everyone had the same starting line.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "type_only",
+   "headline": "BITCOIN HAS NO INSIDERS",
+   "id": "V03",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"90\" y=\"150\" font-family=\"sans-serif\" font-size=\"60\" font-weight=\"bold\" fill=\"#3D3D3D\">BITCOIN HAS NO INSIDERS</text><path d=\"M90,380 L100,390 L120,360\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><text x=\"140\" y=\"395\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\">no pre-mine</text><path d=\"M90,460 L100,470 L120,440\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><text x=\"140\" y=\"475\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\">no insiders</text><path d=\"M90,540 L100,550 L120,520\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><text x=\"140\" y=\"555\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\">no initial investors</text><path d=\"M90,620 L100,630 L120,600\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><text x=\"140\" y=\"635\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\">no CEO</text><path d=\"M90,700 L100,710 L120,680\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><text x=\"140\" y=\"715\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\">no marketing budget</text><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Businesses Want Bitcoin checklist",
+   "needs_check": [
+    "confirm the tightened on-image wording still matches the compliance-approved fairness list exactly"
+   ],
+   "novelty": "Same checklist layout, different subject and audience angle: fairness and trust rather than B2B adoption signals.",
+   "purpose": "Reinforce Bitcoin's fairness story for a literate audience in a format that is cheap to build.",
+   "rationale": "Reuses the cheapest format on the catalog for a theme with strong repeated evidence in the approved copy pool but no visual yet.",
+   "shape": "single image",
+   "source_kind": "archive theme",
+   "source_ref": "Bitcoin's fair launch theme, evidenced by the approved lines \"Bitcoin has no pre-mine... no CEO... pretty fair\" and \"Satoshi designed Bitcoin anonymously, with no funding from anyone, no ICO, no premine, & no research grant\"",
+   "subject": "Bitcoin's fair launch checklist",
+   "target_feeling": "A small jolt of 'huh, that's actually true' credibility.",
+   "visual_direction": "Bold headline at top. Five short lines below it, each a checkmark plus a few words: no pre-mine, no insiders, no initial investors, no CEO, no marketing budget. Orange accent on the checkmarks only. No other imagery. Generous white space, logo bottom right."
+  },
+  {
+   "caption": "Five things people tell themselves before they finally buy Bitcoin, and why none of them hold up. The real question was never about timing.",
+   "compliance": "unapproved",
+   "flags": [
+    "last belief uses the word 'dip'. Confirm the rebuttal reads as explaining the DCA mechanic and not as a buy-the-dip signal"
+   ],
+   "format": "myth_rebuttal",
+   "headline": "YOU ARE NOT LATE",
+   "id": "V04",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"650\" font-family=\"sans-serif\" font-size=\"72\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">YOU ARE NOT LATE</text><circle cx=\"460\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"500\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"580\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"620\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"660\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "5 Bitcoin misconceptions — debunked",
+   "needs_check": [],
+   "novelty": "Narrowly focused on the timing and lateness family of objections rather than general misconceptions about what Bitcoin is.",
+   "purpose": "Address the single biggest hesitation Relai hears, lateness, with a consistent rebuttal format.",
+   "rationale": "Lateness is one of the most repeated themes in the approved copy pool, it has never been given its own myth_rebuttal carousel.",
+   "shape": "carousel",
+   "source_kind": "archive theme",
+   "source_ref": "Lateness and FOMO theme, evidenced by the approved lines \"You're not late to bitcoin\", \"Every Bitcoin skeptic eventually becomes a Bitcoin buyer\", and \"2010: It's too complex / 2014: It's too risky / 2024: It's too expensive\"",
+   "subject": "Reasons people think they are too late",
+   "target_feeling": "Relief, like a reason to keep putting off had just been taken away gently.",
+   "visual_direction": "Cover slide: 'YOU ARE NOT LATE'. Following slides, consistent template, belief in quotes on top, rebuttal directly below in orange: 'It's too complicated' then 'You can buy a fraction, in minutes'; 'It's too risky now' then 'Zoom out, the cycles are nothing new'; 'I can't afford a whole Bitcoin' then 'Most people buy in sats, not whole coins'; 'The early investors already won' then 'Every day is early compared to day one'; 'I'll wait for the next dip' then 'DCA means you buy through every price, not just the bottom'. No imagery, text only, one accent color."
+  },
+  {
+   "caption": "Average Swiss rent in francs has changed little since 2016. Priced in Bitcoin, the same rent costs a fraction of what it used to. Exact figures pending verification from Relai's data before this goes live.",
+   "compliance": "unapproved",
+   "flags": [
+    "past performance"
+   ],
+   "format": "then_now",
+   "headline": "YOUR RENT IN BITCOIN: 2016 VS 2026",
+   "id": "V05",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"130\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">YOUR RENT IN BITCOIN: 2016 VS 2026</text><text x=\"270\" y=\"300\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\" text-anchor=\"middle\">2016</text><text x=\"810\" y=\"300\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#3D3D3D\" text-anchor=\"middle\">2026</text><text x=\"270\" y=\"420\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#3D3D3D\" text-anchor=\"middle\">CHF 1'500</text><text x=\"810\" y=\"420\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#3D3D3D\" text-anchor=\"middle\">CHF 1'500</text><text x=\"270\" y=\"600\" font-family=\"sans-serif\" font-size=\"90\" fill=\"#3D3D3D\" text-anchor=\"middle\">5.2 BTC</text><text x=\"810\" y=\"520\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#111111\" text-anchor=\"middle\">0.03 BTC</text><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Burger priced in BTC: 2016 vs 2026",
+   "needs_check": [
+    "average Swiss rent figure for 2016",
+    "average Swiss rent figure for 2026",
+    "BTC/CHF price at both dates",
+    "a nameable source for the rent data, for example Swiss federal rent statistics"
+   ],
+   "novelty": "Uses a major recurring expense, rent, instead of a one-off small purchase, making the long-term cost-of-living point land harder.",
+   "purpose": "Show the long-term erosion of fiat purchasing power against a recurring, unavoidable cost rather than a novelty purchase.",
+   "rationale": "The then_now format has a strong proven predecessor but zero items actually filed under it, and rent is a stronger everyday anchor than a burger.",
+   "shape": "single image",
+   "source_kind": "format rerun",
+   "source_ref": "then_now format, modeled on the board item Burger priced in BTC: 2016 vs 2026",
+   "subject": "Swiss rent priced in Bitcoin, then and now",
+   "target_feeling": "A quiet gut-check about what money actually buys over a decade.",
+   "visual_direction": "Two-column layout, '2016' and '2026' as small labels above each column. Under each, the rent figure in francs stays the same size type, the Bitcoin equivalent figure sized to visually shrink from left to right. No chart, no icon, just the two sets of numbers. Orange accent on the 2026 Bitcoin figure. Logo bottom right."
+  },
+  {
+   "caption": "Euro supply keeps expanding with every new round of printing. Bitcoin's supply is capped at 21 million, written into its code since day one. One is elastic. The other is not.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "two_line_chart",
+   "headline": "21 MILLION BITCOIN. NO MORE EVER.",
+   "id": "V06",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">21 MILLION BITCOIN. NO MORE EVER.</text><polyline points=\"200,950 500,750 800,450 1000,280\" fill=\"none\" stroke=\"#BFBFBF\" stroke-width=\"4\"/><polyline points=\"200,950 500,800 700,760 1000,750\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4\"/><text x=\"1070\" y=\"270\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#BFBFBF\" text-anchor=\"end\">other currencies</text><text x=\"1070\" y=\"745\" font-family=\"sans-serif\" font-size=\"26\" fill=\"#111111\" text-anchor=\"end\">bitcoin</text><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "Working Harder, Buying Less",
+   "needs_check": [
+    "Euro M2 money supply dataset and timeframe for the rising line, needs a nameable public source such as the ECB statistical data warehouse",
+    "confirm the chart reflects real historical data and no invented curve shape"
+   ],
+   "novelty": "Prior two_line_chart posts are about purchasing power erosion over time. This one is purely about supply mechanics, the hard cap itself, not price or wages.",
+   "purpose": "Make the scarcity argument visual and concrete instead of stated as a slogan.",
+   "rationale": "Approved line with strong existing proof, pairs naturally with a chart format that already has a working template.",
+   "shape": "single image",
+   "source_kind": "format rerun",
+   "source_ref": "two_line_chart format, modeled on the board item Working Harder, Buying Less",
+   "subject": "Euro supply growth versus Bitcoin's fixed cap",
+   "target_feeling": "A calm sense of 'oh, that's just math' clarity.",
+   "visual_direction": "Two lines starting together then diverging, one climbing steadily, one flattening into a hard ceiling. Orange accent on the flat Bitcoin line. No axis numbers invented, label the two lines only. Generous white space, logo bottom right."
+  },
+  {
+   "caption": "Buying ten euros of Bitcoin every week doesn't feel like much on day one. Compounded weekly over months and years, the sats add up quietly in the background. Figures shown come from Relai's own backtest tool, based on historical prices only.",
+   "compliance": "unapproved",
+   "flags": [
+    "ensure the caption and on-image numbers describe DCA behavior only, with no language implying guaranteed growth or yield"
+   ],
+   "format": "step_compounding",
+   "headline": "WATCH TEN EURO A WEEK ADD UP",
+   "id": "V07",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"48\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">WATCH TEN EURO A WEEK ADD UP</text><text x=\"540\" y=\"400\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#3D3D3D\" text-anchor=\"middle\">WEEK 1</text><text x=\"540\" y=\"480\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#3D3D3D\" text-anchor=\"middle\">€10 spent</text><text x=\"540\" y=\"560\" font-family=\"sans-serif\" font-size=\"60\" fill=\"#111111\" text-anchor=\"middle\">23,145 sats</text><path d=\"M500,650 L540,600 L580,650\" stroke=\"#3D3D3D\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"440\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"490\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"540\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><circle cx=\"590\" cy=\"1300\" r=\"8\" fill=\"#BFBFBF\"/><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "3% inflation — what it actually costs you (carousel)",
+   "needs_check": [
+    "exact sats accumulated at week 1, 10, 50, and 100 for a fixed weekly amount, must come from Relai's own backtest tool, not approximated",
+    "confirm which historical price window is used and that it is backward looking only"
+   ],
+   "novelty": "That carousel is a chart comparing two trajectories. This one shows the same single calculation recomputed and advancing, which is the step_compounding device specifically, never used before.",
+   "purpose": "Make the quiet, unglamorous mechanic of regular small purchases feel tangible rather than abstract.",
+   "rationale": "Fills a format gap on the board with a genuinely new way to show the DCA mechanic, which fits the brand's show-the-mechanic principle well.",
+   "shape": "carousel",
+   "source_kind": "net new",
+   "source_ref": "Format has zero items on the board despite being in the catalog, and no existing post shows DCA progression slide by slide rather than as a single chart",
+   "subject": "Weekly ten euro Bitcoin purchases adding up",
+   "target_feeling": "A slow-building sense of 'that's more than I expected'.",
+   "visual_direction": "Carousel, same calculation advancing one interval per slide: week 1, week 10, week 50, week 100. Each slide shows euros spent so far and sats accumulated, nothing else changes between slides but the climbing number. Orange accent on the sats figure only. No chart lines, no icons beyond a small upward arrow. Standalone single image for WhatsApp and X: the week 100 slide plus a one-line caption stating the starting weekly amount."
+  },
+  {
+   "caption": "A self-custodial wallet means you hold the private keys yourself. No exchange, no third party, no one else between you and your Bitcoin.",
+   "compliance": "unapproved",
+   "flags": [],
+   "format": "single_prop",
+   "headline": "YOUR KEYS. YOUR BITCOIN.",
+   "id": "V08",
+   "mock_svg": "<svg viewBox=\"0 0 1080 1350\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1350\" fill=\"#FFFFFF\"/><text x=\"540\" y=\"140\" font-family=\"sans-serif\" font-size=\"56\" font-weight=\"bold\" fill=\"#3D3D3D\" text-anchor=\"middle\">YOUR KEYS. YOUR BITCOIN.</text><circle cx=\"540\" cy=\"500\" r=\"70\" fill=\"none\" stroke=\"#3D3D3D\" stroke-width=\"10\"/><circle cx=\"540\" cy=\"500\" r=\"25\" fill=\"#FFFFFF\" stroke=\"#3D3D3D\" stroke-width=\"6\"/><rect x=\"525\" y=\"570\" width=\"30\" height=\"220\" fill=\"#3D3D3D\"/><rect x=\"555\" y=\"740\" width=\"25\" height=\"20\" fill=\"#3D3D3D\"/><rect x=\"555\" y=\"780\" width=\"40\" height=\"20\" fill=\"#3D3D3D\"/><path d=\"M610,500 Q650,480 640,440\" stroke=\"#111111\" stroke-width=\"5\" fill=\"none\"/><rect x=\"630\" y=\"430\" width=\"30\" height=\"18\" fill=\"#111111\"/><rect x=\"1000\" y=\"1290\" width=\"60\" height=\"24\" fill=\"#BFBFBF\"/></svg>",
+   "nearest_existing": "No One Can Freeze It",
+   "needs_check": [],
+   "novelty": "Prior single_prop posts in this space are defensive or threat-framed, a card in ice, a note behind bars. This one uses a neutral object to make a positive ownership statement instead.",
+   "purpose": "Give the self-custody idea a calm, affirmative image rather than another threat-based metaphor.",
+   "rationale": "The keys theme is one of the most repeated ideas in the approved pool and has only ever been shown as type treatments, never as a clean single_prop image.",
+   "shape": "single image",
+   "source_kind": "archive theme",
+   "source_ref": "The self-custody keys theme, evidenced by the many repeated approved lines around 'not your keys, not your bitcoin' and 'hold your own keys'",
+   "subject": "A single key as self-custody metaphor",
+   "target_feeling": "Ownership and quiet control, not fear.",
+   "visual_direction": "One physical key resting alone on a plain white surface, small orange thread or tag attached to it as the single accent. Nothing else in frame. Shot from directly above or straight on, generous negative space around the object. Logo bottom right."
+  }
+ ],
+ "dropped_count": 0,
+ "generated_at": "2026-12-27 22:35 CET",
+ "mock_palette_is_placeholder": true,
+ "status": "unreviewed",
+ "week": "2026-W53"
+}
