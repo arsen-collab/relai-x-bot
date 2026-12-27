@@ -1,0 +1,298 @@
+{
+ "batch_file": "weekly-suggester/batches/2026-W53.md",
+ "brief_defaults": {
+  "due_days": 3,
+  "image_spec": "1080 x 1350 px, portrait",
+  "languages": [
+   "🇬🇧 EN",
+   "🇩🇪 DE"
+  ],
+  "platform": [
+   "IG"
+  ],
+  "priority": "Medium"
+ },
+ "dropped_count": 0,
+ "generated_at": "2026-12-27 22:29 CET",
+ "ranking_basis": "likes + (2 * reposts), 18 month half-life decay, weak proxy, no impression data",
+ "status": "unreviewed",
+ "suggestions": [
+  {
+   "brief": {
+    "caption": "Bitcoin runs on open, competitive energy markets. The petrodollar runs on oil contracts and alliances. We know which one we'd rather study.",
+    "headline": "Open Markets vs Oil Contracts",
+    "purpose": "Make the bitcoin vs petrodollar comparison visually scannable for a bitcoin-literate X audience.",
+    "suggestion_id": "S01",
+    "target_feeling": "Curious and a little smug, like you just watched a clean argument land.",
+    "visual_direction": "Two column comparison, no chart data. Left column labeled 'Bitcoin' with 'open energy markets', right column labeled 'Petrodollar' with 'oil contracts and alliances'. Orange accent on the Bitcoin column header only. Generous white space between columns. Logo bottom right. Avoid flags, currency symbols, or national imagery."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "geopolitical commentary"
+   ],
+   "id": "S01",
+   "rationale": "Original comparison of Bitcoin to the petrodollar drew strong engagement (79 likes, 9 reposts); keeping the contrast but dropping the casual dismissiveness for a more measured framing.",
+   "source_id": "1671212818551681025",
+   "text": "Bitcoin runs on open, competitive energy markets.\nThe petrodollar runs on oil contracts and alliances.\nWe know which one we'd rather study.",
+   "theme": "bitcoin vs petrodollar",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin was called rat poison. Turns out the poison was already in the system.",
+    "headline": "The Poison Was Already There.",
+    "purpose": "Reframe the old 'rat poison' insult as evidence against the system, not Bitcoin.",
+    "suggestion_id": "S02",
+    "target_feeling": "Wry satisfaction, a joke landing on the right side.",
+    "visual_direction": "Type treatment only. The word 'POISON' large and struck through once in orange, with 'SYSTEM' set below it in the same weight, no strikethrough. No bottle or rat imagery. Generous white space around the two words. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S02",
+   "rationale": "The original 'rat poison' flip (84 likes, 11 reposts) is a recurring archive bit; kept the punch, removed the direct institutional target.",
+   "source_id": "1547612384511938563",
+   "text": "Bitcoin was called rat poison.\nTurns out the poison was already in the system.",
+   "theme": "rat poison reframe",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "McDonald's in Lugano accepts Bitcoin. Real world adoption, one cheeseburger at a time.",
+    "headline": "Bitcoin, Accepted at the Counter.",
+    "purpose": "Show a concrete real world Bitcoin payment example to build adoption credibility.",
+    "suggestion_id": "S03",
+    "target_feeling": "Grounded, this is real and already happening.",
+    "visual_direction": "Single prop: a simple line-drawn location pin icon with a small Bitcoin symbol inside it, centered on white. No McDonald's logo, no golden arches, no burger illustration, avoid trademark use entirely. Pin outline in orange. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "unverified claim"
+   ],
+   "id": "S03",
+   "rationale": "Strong performer (107 likes) built on a concrete, memorable adoption fact rather than price talk.",
+   "source_id": "1577404820692295680",
+   "text": "McDonald's in Lugano accepts Bitcoin.\nReal world adoption, one cheeseburger at a time.",
+   "theme": "real world adoption",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "This year, give someone the gift of holding their own keys. Happy holidays from Relai.",
+    "headline": "Give the Gift of Self-Custody.",
+    "purpose": "Position self-custody as a holiday gift idea to drive seasonal engagement.",
+    "suggestion_id": "S04",
+    "target_feeling": "Warm and generous, a different kind of gift post.",
+    "visual_direction": "Single prop: a simple wrapped gift box line drawing with a small key icon sitting on top instead of a bow. Box outline in neutral gray, key in orange. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S04",
+   "rationale": "Seasonal post performed well (123 likes, 14 reposts); reframed away from implying Bitcoin's value 'keeps giving' toward the self-custody gift idea.",
+   "source_id": "1474811972864589828",
+   "text": "This year, give someone the gift of holding their own keys.\nHappy holidays from Relai.",
+   "theme": "holiday gift",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Same plan every week. Monday plan: stack a few more sats.",
+    "headline": "Monday Plan: Stack a Few More Sats.",
+    "purpose": "Reinforce the weekly stacking habit as routine, not event.",
+    "suggestion_id": "S05",
+    "target_feeling": "Steady and low effort, this is just what Monday looks like.",
+    "visual_direction": "Simple calendar strip showing seven days, Monday highlighted in orange with a small checkmark, the other six days left as plain gray outlines. No numbers, no sat amounts. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S05",
+   "rationale": "Recurring 'stacking sats' theme resonated (83 likes, 11 reposts); simplified to the recurring mechanic without the judgmental framing.",
+   "source_id": "1576917231065235457",
+   "text": "Monday plan: stack a few more sats.\nSame plan every week.",
+   "theme": "weekly stacking habit",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "What keeps you calm when Bitcoin's price drops?",
+    "headline": "What Keeps You Calm When It Drops?",
+    "purpose": "Prompt the audience to share their own coping strategy for volatility, driving replies.",
+    "suggestion_id": "S06",
+    "target_feeling": "Reflective, invited to answer honestly.",
+    "visual_direction": "Single line chart device, a gray jagged line moving down and up across the frame with no axis labels or numbers, and one flat dashed line in orange running steady beneath it to represent staying calm. No price figures. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S06",
+   "rationale": "Open question format on handling drawdowns engaged the audience before; kept as a genuine question rather than advice.",
+   "source_id": "1813254014299218225",
+   "text": "What keeps you calm when Bitcoin's price drops?",
+   "theme": "staying calm, volatility",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Ruin a Bitcoiner's day in five words or less. Go.",
+    "headline": "Ruin a Bitcoiner's Day in Five Words.",
+    "purpose": "Run a light community humor prompt to drive replies and engagement.",
+    "suggestion_id": "S07",
+    "target_feeling": "Playful, inside-joke energy.",
+    "visual_direction": "Type treatment only, the headline set large and centered with a single oversized orange question mark positioned after 'Words'. No other graphic elements. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S07",
+   "rationale": "Simple engagement-bait question that performed solidly (82 likes, 5 reposts); wording tightened, idea unchanged.",
+   "source_id": "1613604220887760925",
+   "text": "Ruin a Bitcoiner's day in five words or less. Go.",
+   "theme": "community humor prompt",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Most people end up saving more than they expected. Buying Bitcoin has a side effect.",
+    "headline": "Buying Bitcoin Has a Side Effect.",
+    "purpose": "Frame buying Bitcoin as a gateway to a stronger saving habit.",
+    "suggestion_id": "S08",
+    "target_feeling": "Pleasantly surprised, a small honest observation.",
+    "visual_direction": "Type treatment comparison: the word 'Spending' set small and struck through in gray, directly above the word 'Saving' set large in orange. No icons, no piggy bank. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [
+    "savings terminology"
+   ],
+   "id": "S08",
+   "rationale": "Original 'addicted to saving' line (55 likes, 11 reposts) tied Bitcoin purchases to a saving habit; reworded as an observed behavior, not a directive.",
+   "source_id": "1661773621340123148",
+   "text": "Buying Bitcoin has a side effect.\nMost people end up saving more than they expected.",
+   "theme": "saving habit",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Price up: noise. Price down: noise. Your Bitcoin stack growing, that's what matters.",
+    "headline": "Your Stack Growing. That's What Matters.",
+    "purpose": "Redirect attention from daily price noise to the long term stacking mechanic.",
+    "suggestion_id": "S09",
+    "target_feeling": "Calm and focused, tuning out the noise.",
+    "visual_direction": "Simple ascending bar chart with four to five bars growing left to right, all bars in orange, no axis values or dates. A thin faint gray squiggly line drawn behind the bars to represent price noise. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S09",
+   "rationale": "One of the stronger performers (99 likes, 11 reposts); kept the exact zoom-out mechanic of focusing on stack size over price swings.",
+   "source_id": "1526239805926830080",
+   "text": "Price up: noise.\nPrice down: noise.\nYour Bitcoin stack growing: that's what matters.",
+   "theme": "zoom out, dca focus",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "You don't have to trust Relai to use Relai. Self-custody means you hold the keys, not us.",
+    "headline": "You Hold the Keys. Not Us.",
+    "purpose": "Clarify the self-custody value proposition, that users hold their own keys.",
+    "suggestion_id": "S10",
+    "target_feeling": "Reassured and in control, not dependent on Relai.",
+    "visual_direction": "Single comparison device: a simple key icon in orange on one side labeled 'You', and a faded, crossed-out key icon in gray on the other side labeled 'Relai'. No vault or lock illustration. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S10",
+   "rationale": "Core self-custody message that performed well (78 likes); restated in the exact approved terminology.",
+   "source_id": "1633895424573726722",
+   "text": "You don't have to trust Relai to use Relai.\nSelf-custody means you hold the keys, not us.",
+   "theme": "self-custody, trustless",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin keeps running with or without permission. You can't ban an open protocol.",
+    "headline": "You Can't Ban an Open Protocol.",
+    "purpose": "Make the case for Bitcoin's resilience as an open, permissionless protocol.",
+    "suggestion_id": "S11",
+    "target_feeling": "Quiet confidence, nothing can shut this down.",
+    "visual_direction": "Simple node network device: five to six small circles connected by thin lines, one circle in orange slightly larger than the rest, the others in gray. No world map, no flags, no national symbols. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S11",
+   "rationale": "High-performing older post (139 likes, 16 reposts) built on a durable, non-price conviction idea.",
+   "source_id": "1421202722297106432",
+   "text": "You can't ban an open protocol.\nBitcoin keeps running with or without permission.",
+   "theme": "open protocol conviction",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Who or what introduced you to Bitcoin?",
+    "headline": "Who Introduced You to Bitcoin?",
+    "purpose": "Prompt an origin-story engagement thread about how people found Bitcoin.",
+    "suggestion_id": "S12",
+    "target_feeling": "Nostalgic, happy to share their own story.",
+    "visual_direction": "Single speech bubble outline centered on white, outline in orange, left empty inside. No face, no person illustration. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S12",
+   "rationale": "Simple community question format that reliably draws replies; kept as-is in spirit.",
+   "source_id": "1803086769455546788",
+   "text": "Who or what introduced you to Bitcoin?",
+   "theme": "origin story engagement",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Good news. Bad news. Price up. Price down. Still 1 BTC = 1 BTC.",
+    "headline": "1 BTC = 1 BTC.",
+    "purpose": "Reinforce the zoom-out mindset that unit count, not price, is the constant.",
+    "suggestion_id": "S13",
+    "target_feeling": "Unshaken, grounded regardless of headlines.",
+    "visual_direction": "Type treatment only, large centered equation '1 BTC = 1 BTC', the equals sign set in orange, both sides of the equation in neutral black. No chart, no price axis. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S13",
+   "rationale": "Strong performer (93 likes, 12 reposts) built on the classic 1 BTC = 1 BTC zoom-out line, kept intact since it carries no price claim.",
+   "source_id": "1527708482694221824",
+   "text": "Good news. Bad news. Price up. Price down.\nStill 1 BTC = 1 BTC.",
+   "theme": "zoom out conviction",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Bitcoin is boring. That's exactly the point.",
+    "headline": "Bitcoin Is Boring. That's the Point.",
+    "purpose": "Make the case that Bitcoin's lack of drama is a feature, not a flaw.",
+    "suggestion_id": "S14",
+    "target_feeling": "Settled and unbothered, almost smug about the boredom.",
+    "visual_direction": "Single flat straight horizontal line drawn in orange across the center of the frame, no axis, no ticks, no data points. Generous white space above and below. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S14",
+   "rationale": "Well-performing, calm framing (87 likes, 7 reposts) that matches the current voice directly; only trimmed for rhythm.",
+   "source_id": "1565767764891009024",
+   "text": "Bitcoin is boring.\nThat's exactly the point.",
+   "theme": "boring by design",
+   "type": "rewrite"
+  },
+  {
+   "brief": {
+    "caption": "Uptober didn't show up. Moonvember's gone quiet. Nobody knows what a month will bring. That's why we stick to a plan, not a prediction.",
+    "headline": "Nobody Knows What a Month Will Bring.",
+    "purpose": "Remind the audience that month-to-month price talk is noise, and a plan beats a prediction.",
+    "suggestion_id": "S15",
+    "target_feeling": "Unbothered, sticking to the plan regardless of the headlines.",
+    "visual_direction": "Simple calendar device: two month boxes labeled 'Uptober' and 'Moonvember' crossed out in gray, next to a third box labeled 'Plan' with a checkmark in orange. No price data, no candlesticks. Generous white space. Logo bottom right."
+   },
+   "compliance": "unapproved",
+   "flags": [],
+   "id": "S15",
+   "rationale": "Original riffed on monthly price memes; rewritten to land the recurring 'don't predict, just stick to the plan' theme instead of implying a forecast.",
+   "source_id": "1990789922572132579",
+   "text": "Uptober didn't show up. Moonvember's gone quiet.\nNobody knows what a month will bring. That's why we stick to a plan, not a prediction.",
+   "theme": "monthly volatility, no predictions",
+   "type": "rewrite"
+  }
+ ],
+ "week": "2026-W53"
+}
